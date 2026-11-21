@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Added teal current-page underlines and keyboard focus rings across the site.
+
 - Made loaded plate buttons teal with a per-side count and a separate minus control. Removing the last pair returns the button to its dark state.
 
 - Matched the Pro demo to Stack’s Forest logger and Live Activity. The plate keypad now shows the loaded bar beside its controls.

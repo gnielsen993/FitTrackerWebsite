@@ -13,7 +13,7 @@ colors:
   panel-text: "#faf9f6"
   panel-muted: "#bcbab6"
   on-accent: "#ffffff"
-  focus: "#66615a"
+  focus: "#0f766e"
   dark-bg: "#000000"
   dark-surface: "#181818"
   dark-text: "#faf9f6"
@@ -21,7 +21,7 @@ colors:
   dark-accent: "#f5f4f1"
   dark-accent-hover: "#c8c7c4"
   dark-line: "#363636"
-  dark-focus: "#dedbd5"
+  dark-focus: "#14b8a6"
 rounded:
   radius: "16px"
   radius-phone: "32px"
@@ -48,6 +48,8 @@ This record describes the current HTML, CSS and small JavaScript implementation.
 The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The black masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
 
 The website follows `prefers-color-scheme`. Dark mode replaces the background, surface, text, muted, accent, hover, line and focus roles with their dark counterparts. Its on-accent role uses the panel color. The Pro panel keeps its own text and background pairing in both modes.
+
+Current-page underlines and keyboard focus rings use Forest teal. The lighter teal is for dark surfaces. Navigation text stays neutral.
 
 ## Typography
 

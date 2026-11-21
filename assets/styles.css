@@ -12,7 +12,8 @@
   --panel: #000000;
   --panel-text: #faf9f6;
   --panel-muted: #bcbab6;
-  --focus: #66615a;
+  --stack-accent-light: #0f766e;
+  --focus: var(--stack-accent-light);
   --plate-ridge: #252525;
   --stack-accent: #14b8a6;
   --stack-bg: #090909;
@@ -39,7 +40,7 @@
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #000000; --surface: #181818; --text: #faf9f6; --muted: #afaeaa; --accent: #f5f4f1; --accent-hover: #c8c7c4; --on-accent: #000000; --line: #363636; --focus: #dedbd5; }
+  :root { --bg: #000000; --surface: #181818; --text: #faf9f6; --muted: #afaeaa; --accent: #f5f4f1; --accent-hover: #c8c7c4; --on-accent: #000000; --line: #363636; --focus: var(--stack-accent); }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: var(--space-l); }
@@ -64,7 +65,15 @@ h3 { font-size: 1.45rem; letter-spacing: -.02em; }
 .brand img { border-radius: 10px; }
 .site-header nav { display: flex; flex-wrap: wrap; gap: var(--space-l); align-items: center; }
 .site-header nav a { font-size: .88rem; color: var(--text); text-decoration: none; padding: var(--space-s) 0; }
-.site-header nav a:hover, .site-header nav a[aria-current] { color: var(--accent); text-decoration: underline; }
+.site-header nav a:hover { text-decoration: underline; }
+.site-header nav a[aria-current="page"], .site-footer nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--focus);
+  text-decoration-thickness: 2px;
+  text-underline-offset: .35em;
+}
+.pro-intro, .preview-console { --focus: var(--stack-accent); }
+.rest-notes { --focus: var(--stack-accent-light); }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-m); min-height: 48px; padding: var(--space-s) var(--space-l); border-radius: var(--radius); font-size: 1rem; font-weight: 650; text-decoration: none; border: 1px solid transparent; }
 .button.primary { color: var(--on-accent); background: var(--accent); }
 .button.primary:hover { background: var(--accent-hover); }
@@ -232,7 +241,7 @@ body.viewer-open { overflow: hidden; }
   position: relative;
   isolation: isolate;
   color: var(--panel-text);
-  --focus: var(--panel-text);
+  --focus: var(--stack-accent);
 }
 .home .site-header::before, .home .hero-focused::before {
   content: "";
