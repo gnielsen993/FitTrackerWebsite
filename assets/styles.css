@@ -310,7 +310,7 @@ body.viewer-open { overflow: hidden; }
 .set-entry { justify-content: flex-start; }
 .set-entry span { font-size: .8rem; color: var(--panel-muted); }
 .set-entry output, #preview-reps { background: var(--stack-raised); border: none; border-radius: var(--space-s); color: var(--stack-type); font: 600 1.75rem/1 var(--font); padding: var(--space-s); }
-.set-entry output, .plate-cell.loaded { background: color-mix(in srgb,var(--stack-accent) 17%,var(--stack-surface)); }
+.set-entry output { background: color-mix(in srgb,var(--stack-accent) 17%,var(--stack-surface)); }
 #preview-log { width: 46px; height: 46px; margin-left: auto; border: 0; border-radius: 50%; background: var(--stack-accent); color: var(--stack-bg); font-size: 1.4rem; }
 .weight-pad { background: var(--stack-raised); }
 .bar-options { display: flex; align-items: center; gap: var(--space-xs); margin-top: var(--space-s); }
@@ -328,10 +328,11 @@ body.viewer-open { overflow: hidden; }
 .load-diagram [data-size="2.5"] { height: 18px; }
 .preview-plates { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--space-xs); }
 .plate-cell { display: flex; align-items: center; border: 1px solid transparent; background: var(--stack-surface); border-radius: var(--space-s); }
-.plate-cell.loaded { border-color: color-mix(in srgb,var(--stack-accent) 45%,transparent); }
+.plate-cell.loaded { border-color: var(--stack-accent); background: var(--stack-accent); }
+.plate-cell.loaded button { color: var(--stack-bg); }
 .plate-cell button { flex: 1; padding: 0; font-weight: 650; background: transparent; }
-.plate-cell b { display: inline-block; margin-left: 2px; padding: 1px 3px; border-radius: var(--space-s); font-size: .71rem; background: var(--stack-accent); color: var(--stack-bg); }
-.plate-cell [data-remove] { flex: 0 0 24px; font-size: 1.1rem; color: var(--stack-accent); }
+.plate-cell b { display: inline-block; margin-left: 3px; padding: 2px 4px; border-radius: var(--space-s); font-size: .75rem; background: var(--stack-bg); color: var(--stack-type); }
+.plate-cell [data-remove] { flex: 0 0 30px; align-self: stretch; border-left: 1px solid var(--stack-bg); font-size: 1.1rem; }
 #preview-remove, #preview-reset, #preview-skip { font-size: .85rem; min-height: 44px; border: 0; background: transparent; color: inherit; text-decoration: underline; text-underline-offset: .22em; }
 .preview-heading { padding: var(--space-xs) var(--space-l); border-top: 1px solid var(--plate-edge); color: var(--panel-muted); font-size: .85rem; }
 .phone-studio { min-height: 475px; display: grid; place-items: center; padding-block: var(--space-l); }

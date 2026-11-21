@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Made loaded plate buttons teal with a per-side count and a separate minus control. Removing the last pair returns the button to its dark state.
+
 - Matched the Pro demo to Stack’s Forest logger and Live Activity. The plate keypad now shows the loaded bar beside its controls.
 
 - Reworked the Pro preview with a two-sided barbell, a plate rack and a working rest timer on the iPhone Lock Screen capture.

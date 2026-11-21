@@ -19,11 +19,11 @@
 <meta name="twitter:image" content="https://stack.lauterstar.com/assets/images/icon-1024.png">
 <link rel="icon" href="assets/images/icon-1024.png">
 <link rel="apple-touch-icon" href="assets/images/icon-1024.png">
-<link rel="stylesheet" href="assets/styles.css">
+<link rel="stylesheet" href="assets/styles.css?v=plate-states-2">
 <script defer src="assets/config.js"></script>
 <script defer src="assets/app.js"></script>
-<script defer src="assets/preview-bar.js"></script>
-<script defer src="assets/pro-preview.js"></script>
+<script defer src="assets/preview-bar.js?v=plate-states-2"></script>
+<script defer src="assets/pro-preview.js?v=plate-states-2"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Stack Pro | Know what to lift next", "description": "Give your next workout a direction with Stack Pro. Get next-set targets, plate calculations and Lock Screen logging. Choose monthly, yearly or lifetime access.", "url": "https://stack.lauterstar.com/pro.html", "isPartOf": {"@id": "https://stack.lauterstar.com/#website"}, "about": {"@id": "https://stack.lauterstar.com/#app"}, "inLanguage": "en-US"}]</script>
 </head><body><!-- THESIS: Sell a better training session, then show the real app that makes it possible.
 OWN-WORLD: Cream and charcoal, Forest accents, the approved plate mark, system type and honest native screenshots.
@@ -65,7 +65,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <div class="bar-options" role="group" aria-label="Bar weight"><span>Bar</span><button type="button" data-bar="45" aria-pressed="true">Oly 45</button><button type="button" data-bar="35" aria-pressed="false">Wmn 35</button><button type="button" data-bar="25" aria-pressed="false">EZ 25</button></div>
 <div class="load-diagram" aria-hidden="true"><span id="left-plates"></span><i></i><span id="right-plates"></span></div>
 <div class="preview-plates" role="group" aria-label="Plate pairs in pounds">
-<div class="plate-cell"><button type="button" data-plate="45">45<b hidden></b></button><button type="button" data-remove="45" aria-label="Remove a 45 lb plate from each side" hidden>−</button></div>
+<div class="plate-cell"><button type="button" id="plate-45" data-plate="45">45<b hidden></b></button><button type="button" data-remove="45" aria-label="Remove a 45 lb plate from each side" hidden>−</button></div>
 <div class="plate-cell"><button type="button" data-plate="35">35<b hidden></b></button><button type="button" data-remove="35" aria-label="Remove a 35 lb plate from each side" hidden>−</button></div>
 <div class="plate-cell"><button type="button" data-plate="25">25<b hidden></b></button><button type="button" data-remove="25" aria-label="Remove a 25 lb plate from each side" hidden>−</button></div>
 <div class="plate-cell"><button type="button" data-plate="10">10<b hidden></b></button><button type="button" data-remove="10" aria-label="Remove a 10 lb plate from each side" hidden>−</button></div>
@@ -104,6 +104,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <div class="story-copy">
 <h2>Load the bar.<br>Skip the math.</h2>
 <p>Choose a weight and see the plates for each side. Spend the time between sets getting ready for the next one.</p>
+<a class="text-link" href="#plate-45" data-keypad-link hidden>Try the plate buttons ↑</a>
 </div>
 <figure class="detail-proof">
 <a class="screen-detail" href="assets/images/screenshots/plates.png" data-screen="plates" aria-label="View full screenshot: The plates needed on each side for a chosen barbell weight">

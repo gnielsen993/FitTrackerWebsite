@@ -33,17 +33,18 @@
       return count > 1 ? count + ' × ' + plate + ' lb' : plate + ' lb';
     });
     get('load').textContent = side.length ? 'Each side: ' + description.join(' + ') : 'Empty bar';
-    bar.setPlates(side, barWeight);
     for (const button of buttons) {
       const count = pairs.filter(value => value === Number(button.dataset.plate)).length;
       const badge = button.querySelector('b');
-      badge.textContent = '×' + count;
+      badge.textContent = count + '×';
+      button.setAttribute('aria-label', 'Add a ' + button.dataset.plate + ' lb plate to each side. Currently ' + count + ' per side.');
       badge.hidden = count === 0;
       button.nextElementSibling.hidden = count === 0;
       button.parentElement.classList.toggle('loaded', count > 0);
       button.disabled = pairs.length >= 8;
     }
     get('remove').disabled = !pairs.length;
+    bar.setPlates(side, barWeight);
   }
 
   function renderTimer() {
@@ -91,7 +92,6 @@
   }
 
   for (const button of buttons) {
-    button.setAttribute('aria-label', 'Add a ' + button.dataset.plate + ' lb plate to each side');
     button.onclick = () => {
       pairs.push(Number(button.dataset.plate));
       renderBar();
@@ -123,4 +123,9 @@
   reset();
   preview.hidden = false;
   document.querySelector('[data-preview-link]').hidden = false;
+  const keypadLink = document.querySelector('[data-keypad-link]');
+  keypadLink.hidden = false;
+  keypadLink.onclick = () => {
+    if (get('logger').hidden) reset();
+  };
 })();
