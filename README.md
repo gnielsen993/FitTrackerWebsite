@@ -30,3 +30,5 @@ Images have provenance in assets/images/PROVENANCE.md and provenance.json. Scree
 ## Checks
 
 Exercise downloads, theme controls, FAQ disclosure, keyboard focus and internal links. Check all pages at 375px and desktop widths, in light and dark. Keep search descriptions, visible copy, JSON-LD, llms.txt and sitemap consistent. Follow STYLE.md.
+
+Enable the sitemap hook in each checkout with `git config core.hooksPath .githooks`. It reads staged HTML and updates the dates of changed pages. CI checks every indexed page against its last commit. Run `python3 scripts/sitemap.py` locally for the same check.
