@@ -8,26 +8,47 @@
   const reps = get('reps');
   for (let count = 1; count <= 20; count++) reps.add(new Option(count, count));
   const buttons = preview.querySelectorAll('[data-plate]');
+  let barWeight = 45;
   let sets = 0;
   let restEnds = 0;
   let interval = null;
-  const weight = () => 45 + 2 * pairs.reduce((sum, plate) => sum + plate, 0);
+  const weight = () => barWeight + 2 * pairs.reduce((sum, plate) => sum + plate, 0);
 
   function renderBar() {
     const side = [...pairs].sort((a, b) => b - a);
     get('weight').textContent = weight();
+    get('entry-weight').textContent = weight();
+    for (const option of preview.querySelectorAll('[data-bar]')) {
+      option.setAttribute('aria-pressed', String(Number(option.dataset.bar) === barWeight));
+    }
+    for (const [id, stack] of [['left-plates', [...side].reverse()], ['right-plates', side]]) {
+      document.getElementById(id).replaceChildren(...stack.map(value => {
+        const disc = document.createElement('i');
+        disc.dataset.size = value;
+        return disc;
+      }));
+    }
     const description = [...new Set(side)].map(plate => {
       const count = side.filter(value => value === plate).length;
       return count > 1 ? count + ' × ' + plate + ' lb' : plate + ' lb';
     });
     get('load').textContent = side.length ? 'Each side: ' + description.join(' + ') : 'Empty bar';
-    bar.setPlates(side);
-    for (const button of buttons) button.disabled = pairs.length >= 8;
+    bar.setPlates(side, barWeight);
+    for (const button of buttons) {
+      const count = pairs.filter(value => value === Number(button.dataset.plate)).length;
+      const badge = button.querySelector('b');
+      badge.textContent = '×' + count;
+      badge.hidden = count === 0;
+      button.nextElementSibling.hidden = count === 0;
+      button.parentElement.classList.toggle('loaded', count > 0);
+      button.disabled = pairs.length >= 8;
+    }
     get('remove').disabled = !pairs.length;
   }
 
   function renderTimer() {
     const seconds = Math.max(0, Math.ceil((restEnds - Date.now()) / 1000));
+    get('clock').classList.toggle('rest-complete', seconds === 0);
     get('clock').textContent = seconds ? Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0') : 'Rest complete';
     get('skip').hidden = !seconds;
     get('repeat').hidden = Boolean(seconds);
@@ -60,6 +81,7 @@
     clearInterval(interval);
     pairs.splice(0, pairs.length, 45);
     sets = 0;
+    barWeight = 45;
     reps.value = '5';
     get('surface').textContent = 'Workout logger';
     get('logger').hidden = false;
@@ -74,6 +96,19 @@
       pairs.push(Number(button.dataset.plate));
       renderBar();
       get('status').textContent = pairs.length === 8 ? 'Preview bar is full.' : '';
+    };
+  }
+  for (const option of preview.querySelectorAll('[data-bar]')) {
+    option.onclick = () => { barWeight = Number(option.dataset.bar); renderBar(); };
+  }
+  for (const minus of preview.querySelectorAll('[data-remove]')) {
+    minus.onclick = () => {
+      const position = pairs.lastIndexOf(Number(minus.dataset.remove));
+      if (position < 0) return;
+      pairs.splice(position, 1);
+      renderBar();
+      if (minus.hidden) minus.previousElementSibling.focus();
+      get('status').textContent = '';
     };
   }
   get('remove').onclick = () => { pairs.pop(); renderBar(); get('status').textContent = ''; };

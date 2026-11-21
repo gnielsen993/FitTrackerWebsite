@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Matched the Pro demo to Stack’s Forest logger and Live Activity. The plate keypad now shows the loaded bar beside its controls.
+
 - Reworked the Pro preview with a two-sided barbell, a plate rack and a working rest timer on the iPhone Lock Screen capture.
 
 - Added a hands-on Stack Pro preview for plate loading, set logging and Lock Screen rest controls.

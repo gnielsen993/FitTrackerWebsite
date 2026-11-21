@@ -7,6 +7,7 @@ function createPreviewBar(canvas) {
   const black = metal('panel'), shade = metal('plate-ridge'), edge = metal('plate-edge');
   const steel = metal('steel'), light = metal('panel-muted'), highlight = metal('panel-text');
   let plates = [];
+  let barWeight = 45;
   let frame = 0;
   let added = -1;
   let start = 0;
@@ -53,12 +54,13 @@ function createPreviewBar(canvas) {
       }
     }
     const progress = Math.min(1,(now-start)/320);
+    const collar = barWeight === 25 ? 106 : 139;
     function stack(sign) {
       let offset = 0;
       const items = plates.map((weight,index) => {
         const thickness = 6 + weight*.17;
         const slide = index === added ? 34 * (1-progress)**3 : 0;
-        const x = sign*(105+offset+slide) - (sign<0 ? thickness : 0);
+        const x = sign*(collar+offset+slide) - (sign<0 ? thickness : 0);
         offset += thickness;
         return {x,thickness,weight};
       });
@@ -76,21 +78,35 @@ function createPreviewBar(canvas) {
         ctx.restore();
       }
     }
-    cylinder(104,164,9,false);
+    cylinder(collar,268-collar,10,false);
     stack(1);
-    cylinder(-104,209,5,false);
-    for (const side of [-1,1]) {
+    if (barWeight === 25) {
+      const bends = [[-collar,0],[-76,0],[-49,14],[-21,-3],[21,-3],[49,14],[76,0],[collar,0]];
+      ctx.beginPath();
+      bends.forEach(([x,y],index) => index ? ctx.lineTo(x,y) : ctx.moveTo(x,y));
+      ctx.lineJoin = 'round';
+      ctx.strokeStyle = edge;
+      ctx.lineWidth = 12;
+      ctx.stroke();
+      ctx.strokeStyle = light;
+      ctx.lineWidth = 6;
+      ctx.stroke();
+    } else {
+      cylinder(-collar,collar*2,barWeight === 35 ? 5.5 : 7,false);
+    }
+    for (const side of barWeight === 25 ? [] : [-1,1]) {
       ctx.fillStyle = edge;
       for(let n=32;n<86;n+=3) ctx.fillRect(n*side,-3,1,6);
     }
     stack(-1);
     // Only the exposed outer sleeve is visible in front of the near plates.
     const used = plates.reduce((total,w)=>total+6+w*.17,0);
-    cylinder(-268,163-used,9,false);
+    cylinder(-268,268-collar-used,10,false);
     if (progress < 1 && added >= 0) frame = requestAnimationFrame(draw);
   }
   new ResizeObserver(()=>draw(performance.now())).observe(canvas);
-  return { setPlates(next) {
+  return { setPlates(next, selectedBar) {
+    barWeight = selectedBar;
     cancelAnimationFrame(frame);
     const extra = next.find(w=>next.filter(v=>v===w).length>plates.filter(v=>v===w).length);
     added = !reduce.matches && extra !== undefined ? next.lastIndexOf(extra) : -1;
