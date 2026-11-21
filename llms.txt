@@ -20,6 +20,7 @@ Optional Firebase usage analytics and crash reports are on by default and can be
 - [Stack Pro: give your next workout a direction](https://stack.lauterstar.com/pro.html)
 - [Make it yours: app themes](https://stack.lauterstar.com/designkit.html)
 - [About Stack](https://stack.lauterstar.com/about.html)
+- [Website accessibility](https://stack.lauterstar.com/accessibility.html)
 - [Support](https://stack.lauterstar.com/support.html)
 - [Privacy](https://stack.lauterstar.com/privacy.html)
 - [Terms and purchases](https://stack.lauterstar.com/terms.html)

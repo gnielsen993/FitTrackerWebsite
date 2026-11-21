@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Shortened the homepage tab to Stack and added browser icons made from the app logo. Added accessibility help, linked the latest release from the homepage and clarified free and Pro features beside the plans. Fixed links from nested missing pages.
+
 - Added teal current-page underlines and keyboard focus rings across the site.
 
 - Made loaded plate buttons teal with a per-side count and a separate minus control. Removing the last pair returns the button to its dark state.
