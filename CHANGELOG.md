@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Reworked the Pro preview with a two-sided barbell, a plate rack and a working rest timer on the iPhone Lock Screen capture.
+
 - Added a hands-on Stack Pro preview for plate loading, set logging and Lock Screen rest controls.
 
 - Rebuilt the homepage opening around the workout logger. Switched the site to black, stone and warm white, and shortened the path from the download link to routines and progress.

@@ -3,6 +3,7 @@
   const preview = document.getElementById('try-pro');
   if (!preview) return;
   const get = name => document.getElementById('preview-' + name);
+  const bar = createPreviewBar(get('bar'));
   const pairs = [45];
   const reps = get('reps');
   for (let count = 1; count <= 20; count++) reps.add(new Option(count, count));
@@ -20,11 +21,7 @@
       return count > 1 ? count + ' × ' + plate + ' lb' : plate + ' lb';
     });
     get('load').textContent = side.length ? 'Each side: ' + description.join(' + ') : 'Empty bar';
-    get('sleeve').replaceChildren(...side.map(plate => {
-      const disc = document.createElement('i');
-      disc.dataset.size = String(plate);
-      return disc;
-    }));
+    bar.setPlates(side);
     for (const button of buttons) button.disabled = pairs.length >= 8;
     get('remove').disabled = !pairs.length;
   }

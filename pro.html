@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="assets/styles.css">
 <script defer src="assets/config.js"></script>
 <script defer src="assets/app.js"></script>
+<script defer src="assets/preview-bar.js"></script>
 <script defer src="assets/pro-preview.js"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Stack Pro | Know what to lift next", "description": "Give your next workout a direction with Stack Pro. Get next-set targets, plate calculations and Lock Screen logging. Choose monthly, yearly or lifetime access.", "url": "https://stack.lauterstar.com/pro.html", "isPartOf": {"@id": "https://stack.lauterstar.com/#website"}, "about": {"@id": "https://stack.lauterstar.com/#app"}, "inLanguage": "en-US"}]</script>
 </head><body><!-- THESIS: Sell a better training session, then show the real app that makes it possible.
@@ -45,30 +46,33 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 </div>
 </section>
 <section id="try-pro" class="pro-preview" aria-labelledby="preview-title" hidden>
-<div class="preview-intro">
-<h2 id="preview-title">Try a set.</h2>
-<p>Add plates to a 45 lb bar, choose your reps and log a set. Then try the rest timer and repeat your set from the Lock Screen preview.</p>
-<p class="fine">Interactive example. Each plate button adds a matching pair. Sets stay in this preview.</p>
-</div>
+<div class="preview-intro"><h2 id="preview-title">Try a set.</h2><p>Load the bar, log your reps and take the next set from your Lock Screen.</p></div>
 <div class="preview-console">
-<div class="preview-heading"><strong id="preview-surface">Workout logger</strong><button type="button" id="preview-reset">Reset</button></div>
-<h3>Barbell bench press</h3>
-<div id="preview-logger">
-<p class="preview-total"><output id="preview-weight">135</output> <small>lb</small></p>
-<div class="preview-bar" aria-hidden="true"><div id="preview-sleeve"></div></div>
+<div id="preview-logger" class="preview-layout">
+<div class="bar-studio">
+<div class="studio-title"><h3>Barbell bench press</h3><p class="preview-total"><output id="preview-weight">135</output> <small>lb</small></p></div>
+<canvas id="preview-bar" aria-hidden="true"></canvas>
 <p id="preview-load">Each side: 45 lb</p>
-<div class="preview-plates" aria-label="Plate pairs">
-<button type="button" data-plate="45">45</button><button type="button" data-plate="35">35</button><button type="button" data-plate="25">25</button><button type="button" data-plate="10">10</button><button type="button" data-plate="5">5</button><button type="button" data-plate="2.5">2.5</button>
 </div>
-<div class="preview-adjust"><button type="button" id="preview-remove">Remove last pair</button><label>Reps <select id="preview-reps"></select></label></div>
-<button class="button primary" type="button" id="preview-log">Log set</button>
+<div class="plate-rack">
+<h3>Load the bar.</h3><p>Tap a plate to add one to each side of the 45 lb bar.</p>
+<div class="preview-plates" role="group" aria-label="Plate pairs in pounds">
+<button type="button" data-plate="45"><span>45</span></button><button type="button" data-plate="35"><span>35</span></button><button type="button" data-plate="25"><span>25</span></button><button type="button" data-plate="10"><span>10</span></button><button type="button" data-plate="5"><span>5</span></button><button type="button" data-plate="2.5"><span>2.5</span></button>
 </div>
-<div id="preview-activity" hidden>
-<p class="preview-total" id="preview-clock" role="timer"></p>
-<p id="preview-last"></p>
-<div class="preview-controls"><button type="button" id="preview-add">+30 seconds</button><button type="button" id="preview-skip">Skip preview rest</button><button class="button primary" type="button" id="preview-repeat" hidden>Repeat set</button></div>
+<button type="button" id="preview-remove">Remove last pair</button>
+<div class="preview-adjust"><label for="preview-reps">Reps</label><select id="preview-reps"></select></div>
+<button class="button primary" type="button" id="preview-log">Log set <span aria-hidden="true">→</span></button>
+</div></div>
+<div id="preview-activity" class="preview-layout" hidden>
+<div class="phone-studio"><div class="rest-phone">
+<div class="live-widget"><strong>Barbell bench press</strong><span id="preview-last"></span>
+<p id="preview-clock" role="timer"></p>
+<div class="preview-controls"><button type="button" id="preview-add">+30 seconds</button><button type="button" id="preview-repeat" hidden>Repeat set</button></div>
+</div></div></div>
+<div class="rest-notes"><h3>Between sets.</h3><p>Your last set is on the Lock Screen. Add time while you rest, or repeat the lift when you’re ready.</p><button type="button" id="preview-skip">Skip preview rest →</button></div>
 </div>
-<p class="preview-status" id="preview-status" role="status"></p>
+<div class="preview-heading"><span id="preview-surface">Workout logger</span><button type="button" id="preview-reset">Reset preview</button></div>
+<p id="preview-status" role="status"></p>
 </div>
 </section>
 <section class="story">
