@@ -1,27 +1,27 @@
 ---
 name: Stack website
-description: Cream, charcoal and real app proof for a calmer training session.
+description: Black, warm white and real app screens for a calmer training session.
 colors:
-  accent: "#0f766e"
-  accent-hover: "#0b5d57"
-  bg: "#faf7f0"
-  surface: "#f0eee5"
-  text: "#1c2522"
-  muted: "#52605a"
-  line: "#c9d1c8"
-  panel: "#123e36"
-  panel-text: "#f3eee3"
-  panel-muted: "#cbded5"
+  accent: "#191919"
+  accent-hover: "#545454"
+  bg: "#faf9f6"
+  surface: "#efeeeb"
+  text: "#171717"
+  muted: "#595854"
+  line: "#d5d4d0"
+  panel: "#000000"
+  panel-text: "#faf9f6"
+  panel-muted: "#bcbab6"
   on-accent: "#ffffff"
-  focus: "#825518"
-  dark-bg: "#1c211f"
-  dark-surface: "#272e2a"
-  dark-text: "#f3eee3"
-  dark-muted: "#b8c7bd"
-  dark-accent: "#83d8c7"
-  dark-accent-hover: "#a3eadb"
-  dark-line: "#49564f"
-  dark-focus: "#f1c985"
+  focus: "#66615a"
+  dark-bg: "#000000"
+  dark-surface: "#181818"
+  dark-text: "#faf9f6"
+  dark-muted: "#afaeaa"
+  dark-accent: "#f5f4f1"
+  dark-accent-hover: "#c8c7c4"
+  dark-line: "#363636"
+  dark-focus: "#dedbd5"
 rounded:
   radius: "16px"
   radius-phone: "32px"
@@ -39,13 +39,13 @@ spacing:
 
 ## Overview
 
-The built world is Balanced Luxury: cream and charcoal, Forest accents, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
+The built world is Balanced Luxury: black, stone and warm white, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
 
 This record describes the current HTML, CSS and small JavaScript implementation. The finish review returned a ship verdict with no material visual fixes. Release checks remain in `RELEASE-2.0.md`; this record does not verify the app, publication or legal content.
 
 ## Colors
 
-The frontmatter records the semantic palette from `assets/styles.css`. Cream supports long reading; deep green supplies a clear accent and a distinct Pro panel. Muted text and thin lines separate supporting content without adding decoration.
+The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The black masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
 
 The website follows `prefers-color-scheme`. Dark mode replaces the background, surface, text, muted, accent, hover, line and focus roles with their dark counterparts. Its on-accent role uses the panel color. The Pro panel keeps its own text and background pairing in both modes.
 
@@ -53,17 +53,17 @@ The website follows `prefers-color-scheme`. Dark mode replaces the background, s
 
 All roles use the required system stack: `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`. No downloaded fonts.
 
-Headings use tight tracking, balanced wrapping and a 1.08 line height. Desktop display size is `clamp(2.7rem, 5.6vw, 5.2rem)` at weight 720; section headings use `clamp(2rem, 4vw, 3.6rem)`. Body text is 17px with a 1.6 line height, falling to 16px on phones. Buttons use weight 650. Captions and small notes use the muted role.
+Headings use tight tracking, balanced wrapping and a 1.08 line height. Desktop display size is `clamp(2.7rem, 5.6vw, 5.2rem)` at weight 600; section headings use `clamp(2rem, 4vw, 3.6rem)`. Body text is 17px with a 1.6 line height, falling to 16px on phones. Buttons use weight 650. Captions and small notes use the muted role.
 
 ## Layout
 
-A centered container caps at 1160px with 24px side padding. The homepage leads with a large logger detail. Compact routine proof, a wider chart, the Pro decision sequence and a Live Activity detail vary the reading rhythm. Pro uses the same detail system. Focused document pages use narrower reading widths.
+A centered container caps at 1160px with 24px side padding. The homepage leads with the native logger framed by concentric plate grooves. Compact routine proof, a wider chart, the Pro decision sequence and a Live Activity detail vary the reading rhythm. Pro uses the same detail system. Focused document pages use narrower reading widths.
 
 At 920px the header wraps and the section gaps tighten. At 600px the hero, stories, Pro panel, personalisation preview and plan choices become single columns. Mobile copy comes before its proof. Section spacing becomes 64px and the largest regular spacing becomes 48px. Screenshots retain their original proportions at every width.
 
 ## Elevation & Depth
 
-The system has no box shadows. Tonal surfaces, whitespace and thin borders define sections. The deep green Pro panel creates contrast through color, with no glass or raised treatment.
+The homepage masthead extends to the viewport edges. Tonal surfaces, whitespace and thin borders define sections. The black Pro panel creates contrast through color, with no glass or raised treatment.
 
 ## Shapes
 

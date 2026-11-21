@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Rebuilt the homepage opening around the workout logger. Switched the site to black, stone and warm white, and shortened the path from the download link to routines and progress.
+
 - Published 2.0.2 release notes covering remembered exercise history, dated previous sets, first-working-set defaults, numbered sets and a stationary number pad.
 - Set the website and homepage structured data to 2.0.2 for the November 10 release, as directed by Gabe.
 - Coordinated with FitnessTracker `Docs/releases/v2.0.2.md`. This patch keeps the existing marketing copy and artwork.
