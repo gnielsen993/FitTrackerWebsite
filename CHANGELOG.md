@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Added a hands-on Stack Pro preview for plate loading, set logging and Lock Screen rest controls.
+
 - Rebuilt the homepage opening around the workout logger. Switched the site to black, stone and warm white, and shortened the path from the download link to routines and progress.
 
 - Published 2.0.2 release notes covering remembered exercise history, dated previous sets, first-working-set defaults, numbered sets and a stationary number pad.

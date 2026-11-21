@@ -22,6 +22,7 @@
 <link rel="stylesheet" href="assets/styles.css">
 <script defer src="assets/config.js"></script>
 <script defer src="assets/app.js"></script>
+<script defer src="assets/pro-preview.js"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Stack Pro | Know what to lift next", "description": "Give your next workout a direction with Stack Pro. Get next-set targets, plate calculations and Lock Screen logging. Choose monthly, yearly or lifetime access.", "url": "https://stack.lauterstar.com/pro.html", "isPartOf": {"@id": "https://stack.lauterstar.com/#website"}, "about": {"@id": "https://stack.lauterstar.com/#app"}, "inLanguage": "en-US"}]</script>
 </head><body><!-- THESIS: Sell a better training session, then show the real app that makes it possible.
 OWN-WORLD: Cream and charcoal, Forest accents, the approved plate mark, system type and honest native screenshots.
@@ -40,7 +41,34 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <h1>Give your next<br>workout a direction.</h1>
 <p class="lead">Stack Pro helps you decide what to lift, what to load and where your week needs attention.</p>
 <p>Your workout log stays free. Add these tools when you want more from it.</p>
-<div class="actions"><a class="app-store-link" href="https://apps.apple.com/us/app/stack-gym-tracker/id6760980211" data-cfg="appStoreUrl" aria-label="Download Stack on the App Store"><img src="assets/images/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a><a href="#choose" class="text-link">Compare access options ↓</a>
+<div class="actions"><a class="app-store-link" href="https://apps.apple.com/us/app/stack-gym-tracker/id6760980211" data-cfg="appStoreUrl" aria-label="Download Stack on the App Store"><img src="assets/images/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a><a href="#try-pro" class="text-link" data-preview-link hidden>Try a set ↓</a><a href="#choose" class="text-link">Compare access options ↓</a>
+</div>
+</section>
+<section id="try-pro" class="pro-preview" aria-labelledby="preview-title" hidden>
+<div class="preview-intro">
+<h2 id="preview-title">Try a set.</h2>
+<p>Add plates to a 45 lb bar, choose your reps and log a set. Then try the rest timer and repeat your set from the Lock Screen preview.</p>
+<p class="fine">Interactive example. Each plate button adds a matching pair. Sets stay in this preview.</p>
+</div>
+<div class="preview-console">
+<div class="preview-heading"><strong id="preview-surface">Workout logger</strong><button type="button" id="preview-reset">Reset</button></div>
+<h3>Barbell bench press</h3>
+<div id="preview-logger">
+<p class="preview-total"><output id="preview-weight">135</output> <small>lb</small></p>
+<div class="preview-bar" aria-hidden="true"><div id="preview-sleeve"></div></div>
+<p id="preview-load">Each side: 45 lb</p>
+<div class="preview-plates" aria-label="Plate pairs">
+<button type="button" data-plate="45">45</button><button type="button" data-plate="35">35</button><button type="button" data-plate="25">25</button><button type="button" data-plate="10">10</button><button type="button" data-plate="5">5</button><button type="button" data-plate="2.5">2.5</button>
+</div>
+<div class="preview-adjust"><button type="button" id="preview-remove">Remove last pair</button><label>Reps <select id="preview-reps"></select></label></div>
+<button class="button primary" type="button" id="preview-log">Log set</button>
+</div>
+<div id="preview-activity" hidden>
+<p class="preview-total" id="preview-clock" role="timer"></p>
+<p id="preview-last"></p>
+<div class="preview-controls"><button type="button" id="preview-add">+30 seconds</button><button type="button" id="preview-skip">Skip preview rest</button><button class="button primary" type="button" id="preview-repeat" hidden>Repeat set</button></div>
+</div>
+<p class="preview-status" id="preview-status" role="status"></p>
 </div>
 </section>
 <section class="story">
