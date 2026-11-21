@@ -32,3 +32,11 @@ Images have provenance in assets/images/PROVENANCE.md and provenance.json. Scree
 Exercise downloads, theme controls, FAQ disclosure, keyboard focus and internal links. Check all pages at 375px and desktop widths, in light and dark. Keep search descriptions, visible copy, JSON-LD, llms.txt and sitemap consistent. Follow STYLE.md.
 
 Enable the sitemap hook in each checkout with `git config core.hooksPath .githooks`. It reads staged HTML and updates the dates of changed pages. CI checks every indexed page against its last commit. Run `python3 scripts/sitemap.py` locally for the same check.
+
+## Public deployment directory
+
+Run `python3 scripts/prepare-public.py /path/to/new-release/web` in a clean checkout. The destination must be new. The command copies the public pages, icons, assets and Apache configuration. Repository notes, image provenance, hooks and scripts stay in the source checkout.
+
+In Plesk, confirm the document root for **stack.lauterstar.com**, back up its current deployment, and configure that subdomain to serve the prepared directory. Enable HTTPS redirection at the host. Apache needs mod_headers and permission to read the supplied .htaccess. If nginx serves static files directly, configure equivalent headers there. Verify the live homepage, icons, preview and a missing nested URL, including response headers. Keep the previous release available for rollback.
+
+HTML, CSS and JavaScript revalidate before reuse. Bump the shared asset version on every referencing page when a script or stylesheet changes. Icons and screenshots use a one-day cache.
