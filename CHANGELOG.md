@@ -4,6 +4,8 @@
 - Set the website version, homepage structured data and the homepage latest-release link to 2.1.0.
 - Coordinated with FitnessTracker `Docs/releases/v2.1.0.md`. Pitch pages are otherwise unchanged. The release date in `updates.html` is the preparation date and must match the real release date before publishing.
 
+- Added the longer name, Stack - Gym Tracker, to the site structured data so search keeps it while the tab stays short.
+
 - Shortened the homepage tab to Stack and added browser icons made from the app logo. Added accessibility help, linked the latest release from the homepage and clarified free and Pro features beside the plans. Fixed links from nested missing pages.
 
 - Added teal current-page underlines and keyboard focus rings across the site.
