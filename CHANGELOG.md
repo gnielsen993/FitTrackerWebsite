@@ -1,5 +1,9 @@
 ## Unreleased
 
+- Prepared 2.2.0 release notes on branch `release/2.2.0`: three tabs, the new look, the calmer workout screen, Progress in four sections and the weekly check-in with Stack Pro. Not on main until the release is live.
+- Strength progress and the bodyweight trend move to Stack Pro in 2.2: removed "basic strength trends" from the free lists on the homepage, Pro, About, Support, Terms and llms.txt, and added the check-in and strength progress to the Pro page. Dated release notes keep their original wording.
+- Set the website version and homepage structured data to 2.2.0. The release date in `updates.html` is the preparation date and must match the real release date before publishing. App screenshots are retaken with the 2.2 capture pass.
+
 - Prepared 2.1.0 release notes on branch `release/2.1.0`: iPhone Duo support, the two-pane workout on iPad, and Floor view with Stack Pro. Not on main until the release is live.
 - Set the website version, homepage structured data and the homepage latest-release link to 2.1.0.
 - Coordinated with FitnessTracker `Docs/releases/v2.1.0.md`. Pitch pages are otherwise unchanged. The release date in `updates.html` is the preparation date and must match the real release date before publishing.

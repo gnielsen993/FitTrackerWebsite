@@ -5,8 +5,8 @@ Spend less time logging. Bring your last workout into your next one. See your li
 Stack helps people keep routines ready, record sets and build a useful training history on iPhone and iPad. Stack Pro adds direction between sets with suggested targets, plate calculations and Lock Screen logging.
 
 ## Free and paid access
-- Free: workout logging, routines, history, basic strength trends, muscle map, data export and import.
-- Optional Stack Pro: next-set targets, plate calculations, iPhone Live Activity controls, weekly coverage targets and routine adjustments, progress photos, guided one-rep max testing, Gym Mode, exercise replacement suggestions and extra appearance choices.
+- Free: workout logging, routines, history, muscle map, data export and import.
+- Optional Stack Pro: a weekly progress check-in, strength progress and the bodyweight trend, next-set targets, plate calculations, iPhone Live Activity controls, weekly coverage targets and routine adjustments, progress photos, guided one-rep max testing, Gym Mode, exercise replacement suggestions and extra appearance choices.
 - Pro has monthly and yearly auto-renewing subscriptions and a one-time lifetime purchase. Current prices and offer eligibility appear in the app before purchase. The whole app is not subscription-only, and all features are not free.
 - Stack 2.0 supports iPhone and iPad on iOS or iPadOS 26.2 or later. Lock Screen and Dynamic Island controls are for compatible iPhones.
 
