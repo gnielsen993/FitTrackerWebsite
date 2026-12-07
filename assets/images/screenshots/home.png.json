@@ -1,3 +1,6 @@
 {
-  "prompt": "Source provenance: FitnessTracker/Marketing/AppStore-2.0/raw/iphone/home.png. Native or pre-existing artwork; not an AI-generated screenshot."
+  "prompt": "Source provenance: FitnessTracker/Marketing/AppStore-2.0/raw/iphone/home.png. Native or pre-existing artwork; not an AI-generated screenshot.",
+  "sha256": "7c8083a71aa57de7692be697492c65f0d96c55505b4f4bdbf0998f9b238a01cd",
+  "captureRun": "iphone-230423.xcresult",
+  "calendar": "Native Gregorian calendar with capture day last in the week"
 }

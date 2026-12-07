@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Refreshed the three Home previews on the Design Kit page with a populated week from Stack 2.2. See FitnessTracker `Docs/releases/v2.2.0.md`.
+
 - Prepared 2.2.0 release notes on branch `release/2.2.0`: three tabs, the new look, the calmer workout screen, Progress in four sections and the weekly check-in with Stack Pro. Not on main until the release is live.
 - Strength progress and the bodyweight trend move to Stack Pro in 2.2: removed "basic strength trends" from the free lists on the homepage, Pro, About, Support, Terms and llms.txt, and added the check-in and strength progress to the Pro page. Dated release notes keep their original wording.
 - Set the website version and homepage structured data to 2.2.0. The release date in `updates.html` is the preparation date and must match the real release date before publishing. App screenshots are retaken with the 2.2 capture pass.

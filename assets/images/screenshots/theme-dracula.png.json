@@ -1,3 +1,6 @@
 {
-  "prompt": "Source provenance: FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-dracula.png. Native or pre-existing artwork; not an AI-generated screenshot."
+  "prompt": "Source provenance: FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-dracula.png. Native or pre-existing artwork; not an AI-generated screenshot.",
+  "sha256": "f1ecfc79ce06ab42db768fd4b33d1a34bc474005e6aaad45ed4a9578d6006e1e",
+  "captureRun": "iphone-230423.xcresult",
+  "calendar": "Native Gregorian calendar with capture day last in the week"
 }

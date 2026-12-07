@@ -1,3 +1,6 @@
 {
-  "prompt": "Source provenance: FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-barbie.png. Native or pre-existing artwork; not an AI-generated screenshot."
+  "prompt": "Source provenance: FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-barbie.png. Native or pre-existing artwork; not an AI-generated screenshot.",
+  "sha256": "d50fe20b69617c0ce388051ae5369277a0ae0d96dcfdbb0b7e4645da1a5bcc36",
+  "captureRun": "iphone-230423.xcresult",
+  "calendar": "Native Gregorian calendar with capture day last in the week"
 }

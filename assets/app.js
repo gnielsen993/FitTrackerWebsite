@@ -12,7 +12,7 @@
       const choice = themes[button.dataset.theme];
       if (!choice) return;
       image.src = `assets/images/screenshots/${choice.file}.png`;
-      image.alt = `Stack Home screen in the ${choice.name} dark theme`;
+      image.alt = `Stack Home screen in the ${choice.name} theme`;
       document.getElementById('theme-description').textContent = choice.description;
       document.querySelectorAll('[data-theme]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
     });
