@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Added Stack™ to the homepage header and the Lauterstar Technologies, Inc. trademark notice to every footer. See FitnessTracker `Docs/releases/v2.2.1.md` for the matching About screen.
+
 - Refreshed the three Home previews on the Design Kit page with a populated week from Stack 2.2. See FitnessTracker `Docs/releases/v2.2.0.md`.
 
 - Prepared 2.2.0 release notes on branch `release/2.2.0`: three tabs, the new look, the calmer workout screen, Progress in four sections and the weekly check-in with Stack Pro. Not on main until the release is live.
