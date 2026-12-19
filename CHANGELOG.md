@@ -1,4 +1,6 @@
-## Unreleased
+## 2026-12-18
+
+- Added the Stack 2.2.1 preview with its App Review submission date. The homepage lists the available version in structured data. Update it when the App Store release goes live.
 
 - Updated the homepage, Pro, Support and release notes for Stack 2.2.1. Explained guided setup, previous sets and the automatic rest timer in Focus. Corrected the reporting defaults in llms.txt and the product brief. See FitnessTracker `Docs/releases/v2.2.1.md`.
 
