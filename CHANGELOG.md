@@ -1,5 +1,7 @@
 ## 2026-12-19
 
+- Fixed an overlap between Support search and the contact details when scrolling or filtering questions.
+
 - The Training room experiment opens with a deadlift demo and a workout tour that follows the scroll. Pro pairs a plate calculator with four feature previews. Themes changes the page palette. Support searches questions and answers. All pages share the new navigation and heading styles.
 
 - On the One more rep branch, try a bench press set on the homepage, follow a 15-second demo rest and switch between Plan, Lift and Rest. The full plate calculator stays on Pro.

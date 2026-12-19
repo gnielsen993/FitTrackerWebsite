@@ -633,6 +633,8 @@ body.viewer-open { overflow: hidden; }
   align-items: start;
 }
 .help .eyeline { color: var(--mint); }
+/* Bound sticky travel to the FAQ row, above the full-width contact block. */
+.help-column { align-self: stretch; min-width: 0; }
 .help-intro { position: sticky; top: calc(var(--header-height) + var(--space-xl)); }
 .help-search { display: grid; gap: var(--space-s); font-size: .925rem; }
 .help-search input {
