@@ -44,3 +44,28 @@ Baseline c7a07db at stack.lauterstar.com. Chrome measured an 85px headline with 
 3. Give the headline room, remove the rings and show one real set. Keep suggested targets labeled Pro.
 4. Put theme choices beside the result. Borrow the selection feedback from [HorizonX sliding tabs](https://horizonx.so/explore/animated-sliding-tabs) using local CSS and buttons.
 5. Compare the same screens and check navigation, downloads, screenshots and theme selection. Record production separately.
+
+## Stack results
+
+Compare the live baseline with local revision da4fdb2. Both captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The Themes screenshots show the same selection without scrolling.
+
+| Screen | Before | After |
+| --- | --- | --- |
+| Desktop, 1366px | ![Old homepage](docs/stack-2026-12-19/home-before.png) | ![New homepage](docs/stack-2026-12-19/home-after.png) |
+| Phone, 375px | ![Old phone header](docs/stack-2026-12-19/phone-before.png) | ![New phone header](docs/stack-2026-12-19/phone-after.png) |
+| Dracula, 375px | ![Old theme choice](docs/stack-2026-12-19/themes-before.png) | ![New theme choice](docs/stack-2026-12-19/themes-after.png) |
+
+| Check | Before | After |
+| --- | --- | --- |
+| Desktop headline size and spacing | 84.7px, -4.66px | 70.3px, -1.76px |
+| Phone header | 117px, scrolls away | 64px, stays visible with menu closed |
+| Theme preview top on phone | 955px, off screen | 324px, whole image visible |
+| Try a workout | Link below the progress section | Hero link opens the existing Pro demo |
+| Browser mark | Square background | Transparent plates at four sizes |
+| Selected homepage files | 321,604 bytes | 307,213 bytes |
+
+File totals include HTML, CSS, page scripts, header mark, store badge and logger image before compression. One small navigation script was added. No third-party code or fonts were added. These figures do not measure load time.
+
+Chrome checks covered all 11 pages at widths from 320 to 1366px, including both appearances at 375 and 1366px. Tested keyboard menu dismissal, theme selection, screenshot viewing, logging, resting and repeating. The 375px check also covered navigation with scripts disabled. Checked local paths, fragments, element nesting and structured data in the public package.
+
+The host administrator still needs to apply and verify the HTTPS policy. See README.md. Check the final tab mark in Safari and confirm that first-time visitors understand the headline. No visitor study or conversion test has run.

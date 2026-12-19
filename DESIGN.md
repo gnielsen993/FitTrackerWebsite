@@ -1,6 +1,6 @@
 ---
 name: Stack website
-description: Black, warm white and real app screens for a calmer training session.
+description: Charcoal, warm white and real app screens for a calmer training session.
 colors:
   accent: "#191919"
   accent-hover: "#545454"
@@ -9,12 +9,12 @@ colors:
   text: "#171717"
   muted: "#595854"
   line: "#d5d4d0"
-  panel: "#000000"
+  panel: "#1c1b1a"
   panel-text: "#faf9f6"
   panel-muted: "#bcbab6"
   on-accent: "#ffffff"
   focus: "#0f766e"
-  dark-bg: "#000000"
+  dark-bg: "#151514"
   dark-surface: "#181818"
   dark-text: "#faf9f6"
   dark-muted: "#afaeaa"
@@ -39,13 +39,13 @@ spacing:
 
 ## Overview
 
-The built world is Balanced Luxury: black, stone and warm white, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
+The built world is Balanced Luxury: charcoal, stone and warm white, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
 
-This record describes the current HTML, CSS and small JavaScript implementation. The finish review returned a ship verdict with no material visual fixes. Release checks remain in `RELEASE-2.0.md`; this record does not verify the app, publication or legal content.
+This record describes the current HTML, CSS and small JavaScript implementation. See WEBSITE-IMPROVEMENT.md for the latest comparison. Release checks remain in `RELEASE-2.0.md`; this record does not verify the app, publication or legal content.
 
 ## Colors
 
-The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The black masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
+The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The charcoal masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
 
 The website follows `prefers-color-scheme`. Dark mode replaces the background, surface, text, muted, accent, hover, line and focus roles with their dark counterparts. Its on-accent role uses the panel color. The Pro panel keeps its own text and background pairing in both modes.
 
@@ -53,30 +53,30 @@ Current-page underlines and keyboard focus rings use Forest teal. The lighter te
 
 ## Typography
 
-All roles use the required system stack: `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`. No downloaded fonts.
+Body copy and headings use the system stack `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`. The homepage question and theme headlines use the local italic serif stack for emphasis. The homepage title caps at 72px with -0.025em spacing. No downloaded fonts.
 
 Headings use tight tracking, balanced wrapping and a 1.08 line height. Desktop display size is `clamp(2.7rem, 5.6vw, 5.2rem)` at weight 600; section headings use `clamp(2rem, 4vw, 3.6rem)`. Body text is 17px with a 1.6 line height, falling to 16px on phones. Buttons use weight 650. Captions and small notes use the muted role.
 
 ## Layout
 
-A centered container caps at 1160px with 24px side padding. The homepage leads with the native logger framed by concentric plate grooves. Compact routine proof, a wider chart, the Pro decision sequence and a Live Activity detail vary the reading rhythm. Pro uses the same detail system. Focused document pages use narrower reading widths.
+A centered container caps at 1160px with 24px side padding. The homepage leads with the full native logger against a soft teal glow. Compact routine proof, a wider chart, the Pro decision sequence and a Live Activity detail vary the reading rhythm. Pro uses the same detail system. Focused document pages use narrower reading widths.
 
-At 920px the header wraps and the section gaps tighten. At 600px the hero, stories, Pro panel, personalisation preview and plan choices become single columns. Mobile copy comes before its proof. Section spacing becomes 64px and the largest regular spacing becomes 48px. Screenshots retain their original proportions at every width.
+At 920px navigation moves into a menu and the section gaps tighten. At 600px the hero, stories, Pro panel, personalisation preview and plan choices become single columns. Mobile copy comes before its proof. Section spacing becomes 64px and the largest regular spacing becomes 48px. Screenshots retain their original proportions at every width.
 
 ## Elevation & Depth
 
-The homepage masthead extends to the viewport edges. Tonal surfaces, whitespace and thin borders define sections. The black Pro panel creates contrast through color, with no glass or raised treatment.
+The homepage masthead extends to the viewport edges. Tonal surfaces, whitespace and thin borders define sections. The charcoal Pro panel creates contrast through color, with no glass or raised treatment.
 
 ## Shapes
 
-Buttons and grouped surfaces share the standard radius. App screenshot corners use the phone radius, reduced to 28px on mobile. The plate icon keeps its established artwork. Screenshot details use CSS clipping and uniform scaling. Each opens the unchanged full image; source artwork is never reconstructed or recolored.
+Buttons and grouped surfaces share the standard radius. App screenshot corners use the phone radius, reduced to 28px on mobile. The touch icon keeps its established artwork. Screenshot details use CSS clipping and uniform scaling. Each opens the unchanged full image; source artwork is never reconstructed or recolored.
 
 ## Components
 
 - **Buttons:** primary links pair accent and on-accent colors with a hover color. Secondary links have a line border. Standard buttons have a 48px minimum height. The Pro panel uses panel-text for its button background and panel for its label.
 - **Focus:** keyboard focus has a 3px outline using the focus token, offset by 5px. The skip link appears on focus.
-- **Navigation:** compact text links use accent color and underlining on hover or the current page. Mobile links wrap into a full row below the brand and download action.
-- **Theme preview:** 56px minimum-height buttons select unchanged Forest, Dracula or Barbie screenshots. Selection updates the image, alternate text, description and `aria-pressed`. These buttons change the app preview, not the website palette.
+- **Navigation:** compact text links use accent color and underlining on hover or the current page. The 64px sticky header keeps the download visible. Without scripts mobile links wrap below it. The small mark uses transparent plates.
+- **Theme preview:** 56px minimum-height buttons select unchanged Forest, Dracula or Barbie screenshots. Selection updates the image, alternate text, description and `aria-pressed`. The selected color also appears behind the phone and around the selected button.
 - **Plans and closing panels:** rounded surfaces use either a line border or the surface role, with token spacing.
 - **Questions:** native details and summary controls expand supporting answers. Thin dividers separate entries.
 - **Motion:** smooth anchor scrolling becomes immediate when reduced motion is requested.
