@@ -2,7 +2,7 @@
 
 Static marketing website for Stack - Gym Tracker, built with HTML, CSS and small vanilla JavaScript files. No build step or runtime dependencies.
 
-The 2.0 site sells less time logging, visible lifting progress and a clearer next workout. Features and actual app screenshots provide evidence for those benefits.
+See [Website improvement](WEBSITE-IMPROVEMENT.md) for design references, before and after screenshots, measurements and open release checks.
 
 ## Run locally
 
@@ -14,9 +14,9 @@ Open http://127.0.0.1:8110/. Publication remains separate from local preview. Se
 
 ## Content
 
-- index.html: main product story and common questions.
+- index.html: product overview, interactive workout demo, theme picker and common questions.
 - pro.html: paid benefits and monthly, yearly and lifetime access.
-- designkit.html: Make it yours, preserving the established URL.
+- designkit.html: Themes, with the original URL preserved.
 - about.html, support.html and press.html: product information, help and assets.
 - privacy.html and terms.html: data and purchase disclosures.
 - updates.html: historical releases.

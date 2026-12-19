@@ -11,7 +11,7 @@ Fill in this sentence for each site. "When ___, I want to ___ so I can ___." Pic
 | Goal | Design choice | Check |
 | --- | --- | --- |
 | Make the promise specific | Use the visitor's language and show a real result beside it | Can someone explain the product and find the next step after a glance? |
-| Give the site its own identity | Borrow type, color and details from the product. Draw a small mark for browser tabs | Check at 16 and 32 pixels on light and dark backgrounds |
+| Give the site its own identity | Borrow type, color and details from the product. Use the approved mark at tab size | Check at 16 and 32 pixels on light and dark backgrounds |
 | Make reading easy | Set a clear type scale and leave room between letters and lines | Check wrapping at 320 and 375 pixels, desktop and 200% zoom |
 | Keep actions within reach | Use short link names and a compact header on long pages | Scroll, follow a deep link and tab back. Keep headings and focus visible |
 | Show the effect of a choice | Put the control and its result in one view | Try each option with touch and keyboard. Repeat with reduced motion |
@@ -42,12 +42,25 @@ Baseline c7a07db at stack.lauterstar.com. Chrome measured an 85px headline with 
 1. Document the hosting fix and a repeatable release check.
 2. Simplify the shared header and browser mark. Keep the app icon intact.
 3. Give the headline room, remove the rings and show one real set. Keep suggested targets labeled Pro.
-4. Put theme choices beside the result. Borrow the selection feedback from [HorizonX sliding tabs](https://horizonx.so/explore/animated-sliding-tabs) using local CSS and buttons.
+4. Put theme choices beside the result. Make the selected theme clear on a phone.
 5. Compare the same screens and check navigation, downloads, screenshots and theme selection. Record production separately.
+
+## What the references changed
+
+This pass kept the two-column hero, system type, black background and real screenshots. The largest change was moving working features into the homepage. The separate Pro and Themes pages still work.
+
+| Reference | Applied to Stack | Left out or already present |
+| --- | --- | --- |
+| [OpenAI](https://openai.com/) Stories screenshot | Separate routines and progress with whitespace. Give the chart its own row. | The black background was already part of Stack. We skipped the thumbnail grid. |
+| [Apple](https://www.apple.com/) navigation screenshot and [Lauterstar](https://lauterstar.com/) | Keep navigation accessible while scrolling. Use a smaller wordmark, shorter labels and a compact phone menu. | The teal current-page underline already existed. We skipped Apple's contrasting product tiles. |
+| [HorizonX sliding tabs](https://horizonx.so/explore/animated-sliding-tabs) | A loose reference for making the active choice stand out. Stack adds swatches, an accent border and a matching glow behind the phone. | Stack already had selectable buttons and screenshot switching. There is no sliding indicator or imported component. |
+| Stack app and saved design examples | Use the app's original three plate layers, a local italic serif and a real set as the headline idea. Use the selected theme to color its surroundings. | The app and touch icons remain intact. |
+
+The scroll effect uses local CSS. Supporting browsers move sections up 16px and fade them in from 75% opacity. Reduced motion skips both effects. No library supplied the animation. Transitions.dev, affectUI, Libraries.dev, Bencho, BoardUI, beUI, Arc UI and Kobra remain references for future exploration. The shared reference list and selection checklist live in `~/Developer/BestPractices/practices/websites.md`.
 
 ## Stack results
 
-Compare the live baseline with the local 52px header revision. Both captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The transition row compares the previous header revision a0c3dbf with the new layout at the same heading position. The Themes screenshots show the same selection without scrolling.
+Compare the live baseline with the updated homepage at c6b3ef6. The captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The transition row compares the intermediate layout at a0c3dbf with the new layout at the same heading position. The Themes screenshots show the same selection without scrolling.
 
 | Screen | Before | After |
 | --- | --- | --- |
@@ -61,7 +74,11 @@ Compare the live baseline with the local 52px header revision. Both captures use
 | Desktop headline size and spacing | 84.7px, -4.66px | 70.3px, -1.76px |
 | Phone header | 117px, scrolls away | 52px, stays visible with menu closed |
 | Theme preview top on phone | 955px, off screen | 312px, whole image visible |
-| Try a workout | Link below the progress section | Hero link jumps to the interactive demo on the homepage |
+| Routines to progress on desktop | 112px bottom padding, a divider and 72px top padding | One 72px gap, reduced to 48px on phones |
+| Section headings at 1366px | 54.6px | 46.4px |
+| Try a workout | Link below the progress section opens Pro | Hero link jumps to the shared demo on the homepage |
+| Theme selection | On the Themes page | On both the homepage and Themes page |
+| Lock Screen | Two columns with a repeated Pro caption | Centered preview with one compatibility note |
 | Browser mark | Square background | Original app plate layers at four sizes |
 | Selected homepage files | 321,604 bytes | 321,082 bytes |
 
@@ -69,4 +86,4 @@ File totals include HTML, CSS, page scripts, header mark, store badge and logger
 
 Chrome checks covered all 11 pages at widths from 320 to 1366px, including both appearances at 375 and 1366px. Tested keyboard menu dismissal, theme selection, screenshot viewing, logging, resting and repeating. The 375px check also covered navigation with scripts disabled. Checked local paths, fragments, element nesting and structured data in the public package.
 
-The host administrator still needs to apply and verify the HTTPS policy. See README.md. Check the final tab mark in Safari and confirm that first-time visitors understand the headline. No visitor study or conversion test has run.
+The six live headers were missing at the initial check. The repository now includes an nginx snippet and a GET check. The host administrator still needs to apply and verify the HTTPS policy. See README.md. Check the final tab mark in Safari and confirm that first-time visitors understand the headline. No visitor study or conversion test has run.
