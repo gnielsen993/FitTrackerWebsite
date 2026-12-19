@@ -108,5 +108,14 @@
       32
     ],
     "origin": "FitnessTracker AppIcon.icon plate SVG layers at 7a73f63, transparent background"
+  },
+  {
+    "path": "assets/images/stack-disc.jpg",
+    "sha256": "175917501c5a1a63890cf10d176e29984149280607fbe950d9caa51df9af67a5",
+    "dimensions": [
+      1440,
+      1440
+    ],
+    "origin": "Original procedural rendering of a 45 lb Stack plate, 2026-12-19"
   }
 ]

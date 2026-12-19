@@ -53,19 +53,19 @@ Current-page underlines and keyboard focus rings use Forest teal. The lighter te
 
 ## Typography
 
-Body copy and headings use the system stack `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`. The homepage question and theme headlines use the local italic serif stack for emphasis. The homepage title caps at 72px with -0.025em spacing. No downloaded fonts.
+Body copy and headings use the system stack `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`. The homepage title and section headlines use the local italic serif stack for emphasis. The first line caps at 100px with -0.025em spacing. The italic word below it uses a larger size. The dial labels use the system monospace font. No downloaded fonts.
 
 Headings use tight tracking, balanced wrapping and a 1.08 line height. Desktop display size is `clamp(2.7rem, 5.6vw, 5.2rem)` at weight 600; section headings use `clamp(2rem, 4vw, 3.6rem)`. Body text is 17px with a 1.6 line height, falling to 16px on phones. Buttons use weight 650. Captions and small notes use the muted role.
 
 ## Layout
 
-A centered container caps at 1160px with 24px side padding. The homepage leads with the full native logger against a soft teal glow. A compact routine sits above a full-width strength chart. The homepage and Pro page share one interactive workout demo. A centered Live Activity and a theme picker follow it on the homepage. Pro uses the same detail system. Focused document pages use narrower reading widths.
+A centered container caps at 1160px with 24px side padding. The homepage pairs One more rep with an interactive weight plate. Plan, Lift and Rest switch between native screenshots. A strength chart follows, with the estimate and change above it. The full barbell demo stays on Pro. Pro uses the same detail system. Focused document pages use narrower reading widths.
 
-At 920px navigation moves into a menu. At 740px the hero, demo and theme picker stack. At 600px routines and plan choices stack. The homepage uses 72px gaps between sections, reduced to 48px on phones. Homepage section headings use `clamp(1.75rem, 3.4vw, 3.05rem)`. Screenshots retain their original proportions at every width.
+At 920px navigation moves into a menu. At 740px the hero, demo and theme picker stack. At 600px plan choices stack. The homepage uses 72px gaps between sections, reduced to 48px on phones. Homepage section headings use `clamp(1.75rem, 3.4vw, 3.05rem)`. Screenshots retain their original proportions at every width.
 
 ## Elevation & Depth
 
-The homepage masthead extends to the viewport edges. Whitespace separates homepage sections. The plate demo pairs a light barbell view with dark controls. Thin dividers separate individual questions.
+The homepage masthead extends to the viewport edges. Whitespace separates homepage sections. The homepage uses a black plate with a teal progress ring. The Pro page pairs a light barbell view with dark controls. Thin dividers separate individual questions.
 
 ## Shapes
 

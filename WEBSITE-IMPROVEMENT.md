@@ -33,6 +33,22 @@ Repeat the same steps with the same viewport, browser, color scheme and content.
 | Mobile and keyboard | | | |
 | Live deployment | | | |
 
+## One more rep experiment
+
+Branch `design/one-more-rep` starts at c9f1dcd. The original report below covers main. This branch asks whether trying a set first gives a clearer sense of the product than seeing a phone first.
+
+| Main | Experiment |
+| --- | --- |
+| [Desktop logger](docs/stack-2026-12-19/home-after.png) | [Working plate dial](docs/one-more-rep/desktop.png) |
+| [Phone homepage](docs/stack-2026-12-19/phone-after.png) | [Phone counter](docs/one-more-rep/phone.png) |
+| Separate routine, logger and Lock Screen examples | [Plan, Lift and Rest selector](docs/one-more-rep/tour.png) |
+
+The dial starts at eight reps on a 135 lb bench press. Adjust from one to twelve, log, rest for fifteen seconds or skip, and reset. No set leaves the page. The plate is original web artwork. The full calculator stays on Pro. With scripts disabled the logger and all three tour screens remain available.
+
+The large serif word and monospace details draw on the saved Clash article. The progress section borrows the score hierarchy from Apple Sports. The three tour buttons use a sliding indicator inspired by HorizonX, implemented locally with CSS. Reduced motion skips the slide. No external code or font is needed.
+
+Tradeoff to test with visitors: the first screen gives them a working control but delays the first native screenshot. Check whether they can identify Stack as a workout log, find the app preview and distinguish the website demo from the app.
+
 ## Stack pilot, 19 December 2026
 
 When I get to the bench, I want to see what I lifted last time so I can start my next set. The main action is downloading Stack. Explain what works free and whether an account is required.
