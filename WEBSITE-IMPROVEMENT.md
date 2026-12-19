@@ -47,7 +47,7 @@ Baseline c7a07db at stack.lauterstar.com. Chrome measured an 85px headline with 
 
 ## Stack results
 
-Compare the live baseline with local revision da4fdb2. Both captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The Themes screenshots show the same selection without scrolling.
+Compare the live baseline with the local 52px header revision. Both captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The Themes screenshots show the same selection without scrolling.
 
 | Screen | Before | After |
 | --- | --- | --- |
@@ -58,11 +58,11 @@ Compare the live baseline with local revision da4fdb2. Both captures use Chrome 
 | Check | Before | After |
 | --- | --- | --- |
 | Desktop headline size and spacing | 84.7px, -4.66px | 70.3px, -1.76px |
-| Phone header | 117px, scrolls away | 64px, stays visible with menu closed |
-| Theme preview top on phone | 955px, off screen | 324px, whole image visible |
+| Phone header | 117px, scrolls away | 52px, stays visible with menu closed |
+| Theme preview top on phone | 955px, off screen | 312px, whole image visible |
 | Try a workout | Link below the progress section | Hero link opens the existing Pro demo |
-| Browser mark | Square background | Transparent plates at four sizes |
-| Selected homepage files | 321,604 bytes | 307,213 bytes |
+| Browser mark | Square background | Original app plate layers at four sizes |
+| Selected homepage files | 321,604 bytes | 307,004 bytes |
 
 File totals include HTML, CSS, page scripts, header mark, store badge and logger image before compression. One small navigation script was added. No third-party code or fonts were added. These figures do not measure load time.
 

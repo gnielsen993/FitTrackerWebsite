@@ -1,6 +1,6 @@
 ---
 name: Stack website
-description: Charcoal, warm white and real app screens for a calmer training session.
+description: Black, warm white and real app screens for a calmer training session.
 colors:
   accent: "#191919"
   accent-hover: "#545454"
@@ -9,12 +9,12 @@ colors:
   text: "#171717"
   muted: "#595854"
   line: "#d5d4d0"
-  panel: "#1c1b1a"
+  panel: "#000000"
   panel-text: "#faf9f6"
   panel-muted: "#bcbab6"
   on-accent: "#ffffff"
   focus: "#0f766e"
-  dark-bg: "#151514"
+  dark-bg: "#000000"
   dark-surface: "#181818"
   dark-text: "#faf9f6"
   dark-muted: "#afaeaa"
@@ -39,13 +39,13 @@ spacing:
 
 ## Overview
 
-The built world is Balanced Luxury: charcoal, stone and warm white, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
+The built world is Balanced Luxury: black, stone and warm white, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
 
 This record describes the current HTML, CSS and small JavaScript implementation. See WEBSITE-IMPROVEMENT.md for the latest comparison. Release checks remain in `RELEASE-2.0.md`; this record does not verify the app, publication or legal content.
 
 ## Colors
 
-The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The charcoal masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
+The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The black masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
 
 The website follows `prefers-color-scheme`. Dark mode replaces the background, surface, text, muted, accent, hover, line and focus roles with their dark counterparts. Its on-accent role uses the panel color. The Pro panel keeps its own text and background pairing in both modes.
 
@@ -65,7 +65,7 @@ At 920px navigation moves into a menu and the section gaps tighten. At 600px the
 
 ## Elevation & Depth
 
-The homepage masthead extends to the viewport edges. Tonal surfaces, whitespace and thin borders define sections. The charcoal Pro panel creates contrast through color, with no glass or raised treatment.
+The homepage masthead extends to the viewport edges. Tonal surfaces, whitespace and thin borders define sections. The black Pro panel creates contrast through color, with no glass or raised treatment.
 
 ## Shapes
 
@@ -75,7 +75,7 @@ Buttons and grouped surfaces share the standard radius. App screenshot corners u
 
 - **Buttons:** primary links pair accent and on-accent colors with a hover color. Secondary links have a line border. Standard buttons have a 48px minimum height. The Pro panel uses panel-text for its button background and panel for its label.
 - **Focus:** keyboard focus has a 3px outline using the focus token, offset by 5px. The skip link appears on focus.
-- **Navigation:** compact text links use accent color and underlining on hover or the current page. The 64px sticky header keeps the download visible. Without scripts mobile links wrap below it. The small mark uses transparent plates.
+- **Navigation:** compact text links use accent color and underlining on hover or the current page. The 52px sticky header stays black on every page in both appearances. It pairs the app’s original plate layers with Stack™ and keeps the download visible. Without scripts mobile links wrap below it. The small mark uses transparent plates.
 - **Theme preview:** 56px minimum-height buttons select unchanged Forest, Dracula or Barbie screenshots. Selection updates the image, alternate text, description and `aria-pressed`. The selected color also appears behind the phone and around the selected button.
 - **Plans and closing panels:** rounded surfaces use either a line border or the surface role, with token spacing.
 - **Questions:** native details and summary controls expand supporting answers. Thin dividers separate entries.

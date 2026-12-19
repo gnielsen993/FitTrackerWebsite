@@ -6,4 +6,4 @@ The new website screenshots are copied byte for byte from FitnessTracker/Marketi
 
 Other pre-existing screenshots and the App Store badge remain historical repository assets. New pages use only the files listed in the adjacent provenance manifest.
 
-The touch icon is a resized copy of the approved Stack icon. The transparent browser and header marks use a simplified drawing of three plates in teal and cream. The ICO contains 16, 32, 48 and 64 pixel versions.
+The touch icon is a resized copy of the approved Stack icon. The transparent browser and header marks use the original bottom, middle and top SVG layers from FitnessTracker/AppIcon.icon/Assets at 7a73f63. The export uses viewBox 96 112 832 832 without the square background. The ICO contains 16, 32, 48 and 64 pixel versions.

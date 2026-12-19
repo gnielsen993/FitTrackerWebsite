@@ -1,5 +1,7 @@
 ## 2026-12-19
 
+- Restored pure black and the original Stack plate artwork. All pages share a 52px black header with Stack™.
+
 - Moved the theme preview next to the color choices and added an accent behind each screen.
 
 - The homepage pairs a previous set with a possible next rep. It shows the whole logger, links to the set demo and explains offline logging.
