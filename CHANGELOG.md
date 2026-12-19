@@ -1,5 +1,7 @@
 ## 2026-12-19
 
+- Moved the theme preview next to the color choices and added an accent behind each screen.
+
 - The homepage pairs a previous set with a possible next rep. It shows the whole logger, links to the set demo and explains offline logging.
 
 - Added a sticky header, a compact phone menu and transparent plate icons for the header and browser tab. Shortened the navigation labels and reduced the homepage trademark.
