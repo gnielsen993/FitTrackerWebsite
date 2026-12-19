@@ -40,3 +40,9 @@ Run `python3 scripts/prepare-public.py /path/to/new-release/web` in a clean chec
 In Plesk, confirm the document root for **stack.lauterstar.com**, back up its current deployment, and configure that subdomain to serve the prepared directory. Enable HTTPS redirection at the host. Apache needs mod_headers and permission to read the supplied .htaccess. If nginx serves static files directly, configure equivalent headers there. Verify the live homepage, icons, preview and a missing nested URL, including response headers. Keep the previous release available for rollback.
 
 HTML, CSS and JavaScript revalidate before reuse. Bump the shared asset version on every referencing page when a script or stylesheet changes. Icons and screenshots use a one-day cache.
+
+### HTTPS headers on nginx
+
+Run `sh scripts/check-headers.sh` before and after a release. It compares the homepage GET with the exact values in `deploy/stack-https.conf`. Review differences, including stricter host policies.
+
+If nginx serves the files directly, have the host administrator save the active configuration and check for existing or inherited headers first. Apply the snippet only to Stack's HTTPS server, with HTTP redirected to HTTPS. Use one source for each header. Check any location blocks that set their own headers. Keep Apache's file for Apache deployments. Test the configuration before reload. Verify the homepage, error page, theme picker and Pro demo before enabling long-lived HSTS. Restore the saved configuration on failure. Browsers can retain HSTS after rollback, so keep HTTPS available.
