@@ -6,14 +6,14 @@ Stack helps people keep routines ready, record sets and build a useful training 
 
 ## Free and paid access
 - Free: workout logging, routines, history, muscle map, data export and import.
-- Optional Stack Pro: a weekly progress check-in, strength progress and the bodyweight trend, next-set targets, plate calculations, iPhone Live Activity controls, weekly coverage targets and routine adjustments, progress photos, guided one-rep max testing, Gym Mode, exercise replacement suggestions and extra appearance choices.
+- Optional Stack Pro: a weekly progress check-in, strength progress and the bodyweight trend, next-set targets, plate calculations, iPhone Live Activity controls, weekly coverage targets and routine adjustments, progress photos, guided one-rep max testing, Focus with automatic Floor view during timed rests, exercise replacement suggestions and extra appearance choices.
 - Pro has monthly and yearly auto-renewing subscriptions and a one-time lifetime purchase. Current prices and offer eligibility appear in the app before purchase. The whole app is not subscription-only, and all features are not free.
-- Stack 2.0 supports iPhone and iPad on iOS or iPadOS 26.2 or later. Lock Screen and Dynamic Island controls are for compatible iPhones.
+- Stack supports iPhone and iPad on iOS or iPadOS 26.2 or later. Lock Screen and Dynamic Island controls are for compatible iPhones.
 
 ## Data choices
 No account is required for workout logging, which works offline. Optional iCloud sync uses Sign in with Apple. Optional Apple Health integration can write workouts and read or write bodyweight with permission.
 
-Optional Firebase usage analytics and crash reports are on by default and can be turned off in Profile > Privacy & Data. Reports include product and purchase events, installation identifiers and limited training-related values. Do not describe Stack as having no analytics, no telemetry or anonymous-only diagnostics. Read the privacy policy for details. Stack does not sell training data or use it for advertising.
+Optional Firebase usage analytics and crash reports stay off until you choose to share. Change each setting separately in Profile > Privacy & Data. Reports can include product and purchase events and installation identifiers. Do not describe Stack as having no analytics, no telemetry or anonymous-only diagnostics. Read the privacy policy for details. Stack does not sell training data or use it for advertising.
 
 ## Canonical pages
 - [Start with your next workout](https://stack.lauterstar.com/)
