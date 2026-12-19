@@ -1,3 +1,7 @@
+## 2026-12-19
+
+- Added a sticky header, a compact phone menu and transparent plate icons for the header and browser tab. Shortened the navigation labels and reduced the homepage trademark.
+
 ## 2026-12-18
 
 - Added the Stack 2.2.1 preview with its App Review submission date. The homepage lists the available version in structured data. Update it when the App Store release goes live.

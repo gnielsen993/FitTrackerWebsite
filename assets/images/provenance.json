@@ -90,5 +90,23 @@
       2622
     ],
     "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-barbie.png"
+  },
+  {
+    "path": "assets/images/plates.png",
+    "sha256": "92b4e3db51c47e2cdd615b13c9981454af65a8f9355ef1a3386f01304727ce37",
+    "dimensions": [
+      64,
+      64
+    ],
+    "origin": "Stack plate mark drawn for the website"
+  },
+  {
+    "path": "assets/images/favicon-32.png",
+    "sha256": "2b99740d9c3ac74d1f66dc62496f975c8026f571856586fd73737f8114125a5b",
+    "dimensions": [
+      32,
+      32
+    ],
+    "origin": "Stack plate mark drawn for the website"
   }
 ]
