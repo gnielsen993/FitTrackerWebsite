@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Prepared Stack 2.2.1 on the trademark branch. Updated the homepage link, structured data and site version. Added notes on lift changes, automatic Floor view and first-week setup. Add the public release date before publishing. See FitnessTracker `Docs/releases/v2.2.1.md`.
+
 - Added Stack™ to the homepage header and the Lauterstar Technologies, Inc. trademark notice to every footer. See FitnessTracker `Docs/releases/v2.2.1.md` for the matching About screen.
 
 - Refreshed the three Home previews on the Design Kit page with a populated week from Stack 2.2. See FitnessTracker `Docs/releases/v2.2.0.md`.
