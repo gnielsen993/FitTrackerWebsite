@@ -47,11 +47,12 @@ Baseline c7a07db at stack.lauterstar.com. Chrome measured an 85px headline with 
 
 ## Stack results
 
-Compare the live baseline with the local 52px header revision. Both captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The Themes screenshots show the same selection without scrolling.
+Compare the live baseline with the local 52px header revision. Both captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The transition row compares the previous header revision a0c3dbf with the new layout at the same heading position. The Themes screenshots show the same selection without scrolling.
 
 | Screen | Before | After |
 | --- | --- | --- |
 | Desktop, 1366px | ![Old homepage](docs/stack-2026-12-19/home-before.png) | ![New homepage](docs/stack-2026-12-19/home-after.png) |
+| Routine to progress, 1366px | ![Former divided sections](docs/stack-2026-12-19/transition-before.png) | ![Full-width progress section](docs/stack-2026-12-19/transition-after.png) |
 | Phone, 375px | ![Old phone header](docs/stack-2026-12-19/phone-before.png) | ![New phone header](docs/stack-2026-12-19/phone-after.png) |
 | Dracula, 375px | ![Old theme choice](docs/stack-2026-12-19/themes-before.png) | ![New theme choice](docs/stack-2026-12-19/themes-after.png) |
 
@@ -60,11 +61,11 @@ Compare the live baseline with the local 52px header revision. Both captures use
 | Desktop headline size and spacing | 84.7px, -4.66px | 70.3px, -1.76px |
 | Phone header | 117px, scrolls away | 52px, stays visible with menu closed |
 | Theme preview top on phone | 955px, off screen | 312px, whole image visible |
-| Try a workout | Link below the progress section | Hero link opens the existing Pro demo |
+| Try a workout | Link below the progress section | Hero link jumps to the interactive demo on the homepage |
 | Browser mark | Square background | Original app plate layers at four sizes |
-| Selected homepage files | 321,604 bytes | 307,004 bytes |
+| Selected homepage files | 321,604 bytes | 321,082 bytes |
 
-File totals include HTML, CSS, page scripts, header mark, store badge and logger image before compression. One small navigation script was added. No third-party code or fonts were added. These figures do not measure load time.
+File totals include HTML, CSS, page scripts, header mark, store badge and logger image before compression. The homepage now includes the navigation script and the shared workout demo scripts. No third-party code or fonts were added. These figures do not measure load time.
 
 Chrome checks covered all 11 pages at widths from 320 to 1366px, including both appearances at 375 and 1366px. Tested keyboard menu dismissal, theme selection, screenshot viewing, logging, resting and repeating. The 375px check also covered navigation with scripts disabled. Checked local paths, fragments, element nesting and structured data in the public package.
 

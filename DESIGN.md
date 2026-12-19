@@ -59,13 +59,13 @@ Headings use tight tracking, balanced wrapping and a 1.08 line height. Desktop d
 
 ## Layout
 
-A centered container caps at 1160px with 24px side padding. The homepage leads with the full native logger against a soft teal glow. Compact routine proof, a wider chart, the Pro decision sequence and a Live Activity detail vary the reading rhythm. Pro uses the same detail system. Focused document pages use narrower reading widths.
+A centered container caps at 1160px with 24px side padding. The homepage leads with the full native logger against a soft teal glow. A compact routine sits above a full-width strength chart. The homepage and Pro page share one interactive workout demo. A centered Live Activity and a theme picker follow it on the homepage. Pro uses the same detail system. Focused document pages use narrower reading widths.
 
-At 920px navigation moves into a menu and the section gaps tighten. At 600px the hero, stories, Pro panel, personalisation preview and plan choices become single columns. Mobile copy comes before its proof. Section spacing becomes 64px and the largest regular spacing becomes 48px. Screenshots retain their original proportions at every width.
+At 920px navigation moves into a menu. At 740px the hero, demo and theme picker stack. At 600px routines and plan choices stack. The homepage uses 72px gaps between sections, reduced to 48px on phones. Homepage section headings use `clamp(1.75rem, 3.4vw, 3.05rem)`. Screenshots retain their original proportions at every width.
 
 ## Elevation & Depth
 
-The homepage masthead extends to the viewport edges. Tonal surfaces, whitespace and thin borders define sections. The black Pro panel creates contrast through color, with no glass or raised treatment.
+The homepage masthead extends to the viewport edges. Whitespace separates homepage sections. The plate demo pairs a light barbell view with dark controls. Thin dividers separate individual questions.
 
 ## Shapes
 
@@ -73,13 +73,13 @@ Buttons and grouped surfaces share the standard radius. App screenshot corners u
 
 ## Components
 
-- **Buttons:** primary links pair accent and on-accent colors with a hover color. Secondary links have a line border. Standard buttons have a 48px minimum height. The Pro panel uses panel-text for its button background and panel for its label.
+- **Buttons:** primary links pair accent and on-accent colors with a hover color. Secondary links have a line border. Standard buttons have a 48px minimum height. The workout demo uses teal for logging a set.
 - **Focus:** keyboard focus has a 3px outline using the focus token, offset by 5px. The skip link appears on focus.
 - **Navigation:** compact text links use accent color and underlining on hover or the current page. The 52px sticky header stays black on every page in both appearances. It pairs the app’s original plate layers with Stack™ and keeps the download visible. Without scripts mobile links wrap below it. The small mark uses transparent plates.
 - **Theme preview:** 56px minimum-height buttons select unchanged Forest, Dracula or Barbie screenshots. Selection updates the image, alternate text, description and `aria-pressed`. The selected color also appears behind the phone and around the selected button.
 - **Plans and closing panels:** rounded surfaces use either a line border or the surface role, with token spacing.
 - **Questions:** native details and summary controls expand supporting answers. Thin dividers separate entries.
-- **Motion:** smooth anchor scrolling becomes immediate when reduced motion is requested.
+- **Motion:** Sections rise 16px as they enter view in browsers with scroll animations. Reduced motion disables the rise and smooth scrolling.
 
 ## Do's and Don'ts
 

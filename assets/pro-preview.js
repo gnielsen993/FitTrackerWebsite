@@ -2,6 +2,7 @@
 (() => {
   const preview = document.getElementById('try-pro');
   if (!preview) return;
+  mountPreviewConsole(preview);
   const get = name => document.getElementById('preview-' + name);
   const bar = createPreviewBar(get('bar'));
   const pairs = [45];
@@ -124,6 +125,8 @@
   preview.hidden = false;
   document.querySelector('[data-preview-link]').hidden = false;
   const keypadLink = document.querySelector('[data-keypad-link]');
+  if (!keypadLink) return;
+  keypadLink.href = '#plate-45';
   keypadLink.hidden = false;
   keypadLink.onclick = () => {
     if (get('logger').hidden) reset();
