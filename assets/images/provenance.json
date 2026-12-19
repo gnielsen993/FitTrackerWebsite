@@ -117,5 +117,23 @@
       1440
     ],
     "origin": "Original procedural rendering of a 45 lb Stack plate, 2026-12-19"
+  },
+  {
+    "path": "assets/images/deadlift.jpg",
+    "sha256": "4f1544868d83d5f8b37249057363b9d955382a27ee8c22a66b1ed52b14e3da71",
+    "dimensions": [
+      2160,
+      1440
+    ],
+    "origin": "Victor Freitas via Unsplash https://unsplash.com/photos/person-lifting-barbell-in-gym-vqDAUejnwKw"
+  },
+  {
+    "path": "assets/images/overhead.jpg",
+    "sha256": "d1dcba0b2981cb26860956ae83bb3dc1a1b2cd06a2376da2ad5dfebcd4bd1f42",
+    "dimensions": [
+      1280,
+      1916
+    ],
+    "origin": "Redd Francisco via Unsplash https://unsplash.com/photos/a-man-lifting-a-barbell-in-a-dark-gym-t9DxAo7VOCg"
   }
 ]

@@ -20,17 +20,12 @@
 <link rel="icon" href="favicon.ico?v=4" sizes="16x16 32x32 48x48 64x64">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png?v=4">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/styles.css?v=20261219.3">
+<link rel="stylesheet" href="assets/styles.css?v=room.1">
 <script defer src="assets/config.js?v=20261120.1"></script>
-<script defer src="assets/navigation.js"></script>
-<script defer src="assets/app.js?v=20261219.3"></script>
+<script defer src="assets/navigation.js?v=room.1"></script>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebPage", "name": "Stack Support | Purchases, backups and workout help", "description": "Get help with Stack Pro, restore a purchase, cancel a subscription or move your workout log. Find quick answers and contact Stack support.", "url": "https://stack.lauterstar.com/support.html", "isPartOf": {"@id": "https://stack.lauterstar.com/#website"}, "about": {"@id": "https://stack.lauterstar.com/#app"}, "inLanguage": "en-US"}]</script>
-</head><body><!-- THESIS: Sell a better training session, then show the real app that makes it possible.
-OWN-WORLD: Cream and charcoal, Forest accents, the approved plate mark, system type and honest native screenshots.
-STORY: Less logging friction, visible progress, an optional next step with Pro, then download.
-FIRST VIEWPORT: A large outcome-led headline and download action beside the real workout screen.
-FORM: A product story with alternating proof and short copy. Existing brand, code-led implementation.
-FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance -->
+<script defer src="assets/support.js"></script>
+</head><body class="help">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div class="container">
 <header class="site-header"><a class="brand" href="index.html" aria-label="Stack home"><img src="assets/images/plates.png?v=4" width="26" height="26" alt=""><span>Stack<sup>™</sup></span></a>
@@ -38,12 +33,17 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 </nav><a class="app-store-link" href="https://apps.apple.com/us/app/stack-gym-tracker/id6760980211" data-cfg="appStoreUrl" aria-label="Download Stack on the App Store"><img src="assets/images/app-store-badge.svg" alt="Download on the App Store" width="180" height="60"></a>
 </header>
 <main id="main-content" class="doc">
-<h1>Get back to<br>your workout.</h1>
-<p class="lead">Help with your log, your upgrade and your training data.</p>
-<div class="support-contact">
-<h2>Ask us for help.</h2>
-<p>Email <a href="mailto:support@lauterstar.com" data-cfg="supportEmail">support@lauterstar.com</a>. Tell us what happened, your device and the Stack version shown in About. Please leave private workout data and photos out unless you choose to share them.</p>
+<div class="help-intro">
+<p class="eyeline">Stack support</p>
+<h1>Back to your workout.</h1>
+<div class="help-search" role="search" hidden>
+<label for="find-answer">Search questions and answers</label>
+<input id="find-answer" type="search" placeholder="Try rest timer or refund">
+<output for="find-answer" aria-live="polite"></output>
 </div>
+</div>
+<div class="help-topics">
+<section>
 <h2>Purchases and Pro</h2>
 <details open><summary>Do I have to pay now?</summary>
 <p>No. You can keep logging workouts, reviewing your history and using the muscle map for free. Stack Pro adds optional training tools, with monthly, yearly or lifetime access.</p>
@@ -61,11 +61,15 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <details><summary>What happens when Pro ends?</summary>
 <p>Your saved training data remains available. Free logging, history and exports continue to work; Pro tools require active access.</p>
 </details>
+</section>
+<section>
 <h2>During a workout</h2>
 <details open id="floor-view"><summary>Why does my rest timer fill the screen?</summary>
 <p>Starting in Stack 2.2.1 with Pro, Focus opens Floor view during timed rests so you can see the countdown and your next set from a distance. Stack returns to your log when the timer ends. You can also close Floor view early.</p>
 <p>To keep it open between rests, choose <strong>Keep Floor view on</strong> from the exercise menu in Focus.</p>
 </details>
+</section>
+<section>
 <h2>Your training data</h2>
 <details><summary>Can I move my log to another device?</summary>
 <p>Use Backup &amp; Transfer in your profile to export a backup, or enable optional iCloud sync. Progress photos have a separate photo backup. Keep copies somewhere safe before changing devices.</p>
@@ -76,6 +80,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 <details><summary>Can I train without an account?</summary>
 <p>Yes. Your workout log works offline without signing in. Sign in with Apple is only needed if you choose optional sync.</p>
 </details>
+</section>
+</div>
+<div class="support-contact">
+<h2>Ask us for help.</h2>
+<p>Email <a href="mailto:support@lauterstar.com" data-cfg="supportEmail">support@lauterstar.com</a>. Tell us what happened, your device and the Stack version shown in About. Please leave private workout data and photos out unless you choose to share them.</p>
+</div>
 </main>
 <footer class="site-footer">
 <div class="footer-brand"><a class="brand" href="index.html">Stack</a>

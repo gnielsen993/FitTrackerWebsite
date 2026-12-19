@@ -1,5 +1,7 @@
 ## 2026-12-19
 
+- The Training room experiment opens with a deadlift demo and a workout tour that follows the scroll. Pro pairs a plate calculator with four feature previews. Themes changes the page palette. Support searches questions and answers. All pages share the new navigation and heading styles.
+
 - On the One more rep branch, try a bench press set on the homepage, follow a 15-second demo rest and switch between Plan, Lift and Rest. The full plate calculator stays on Pro.
 
 - Tightened homepage spacing and reduced heading sizes. Added a full-width strength chart, a centered Lock Screen preview and optional scroll motion. Visitors can try the Pro workout demo and change themes on the homepage.

@@ -1,25 +1,3 @@
-// Preview real app screens without recoloring or reconstructing their interface.
-(() => {
-  const themes = {
-    forest: { file: 'home', name: 'Forest', description: 'Forest pairs teal with black. Included free.' },
-    dracula: { file: 'theme-dracula', name: 'Dracula', description: 'Dracula adds a flash of purple. With Pro.' },
-    barbie: { file: 'theme-barbie', name: 'Barbie', description: 'Barbie brings bright pink to your log. With Pro.' }
-  };
-  const image = document.getElementById('theme-preview');
-  if (!image) return;
-  document.querySelector('.theme-options').hidden = false;
-  document.querySelectorAll('[data-theme]').forEach(button => {
-    button.addEventListener('click', () => {
-      const choice = themes[button.dataset.theme];
-      if (!choice) return;
-      image.src = `assets/images/screenshots/${choice.file}.png`;
-      image.alt = `Stack Home screen in the ${choice.name} theme`;
-      document.getElementById('theme-description').textContent = choice.description;
-      document.querySelectorAll('[data-theme]').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-    });
-  });
-})();
-
 // Keep direct image links as a no-JavaScript fallback.
 (() => {
   const viewer = document.querySelector('.screen-viewer');

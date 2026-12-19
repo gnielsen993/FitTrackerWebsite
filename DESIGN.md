@@ -39,47 +39,27 @@ spacing:
 
 ## Overview
 
-The built world is Balanced Luxury: black, stone and warm white, the approved plate mark, system type and unchanged native app screenshots. The static marketing site leads with customer benefits and uses app screens as proof. Its restrained visual language carries across the home, Pro, personalisation and document pages.
-
-This record describes the current HTML, CSS and small JavaScript implementation. See WEBSITE-IMPROVEMENT.md for the latest comparison. Release checks remain in `RELEASE-2.0.md`; this record does not verify the app, publication or legal content.
+The Training room branch pairs gym photography with the original plate mark and native app screenshots. See [the comparison](WEBSITE-IMPROVEMENT.md) for the earlier concepts.
 
 ## Colors
 
-The frontmatter records the semantic palette from `assets/styles.css`. Warm white supports long reading. The black masthead frames the workout logger in both appearances. Muted text and thin lines separate supporting content without adding decoration.
-
-The website follows `prefers-color-scheme`. Dark mode replaces the background, surface, text, muted, accent, hover, line and focus roles with their dark counterparts. Its on-accent role uses the panel color. The Pro panel keeps its own text and background pairing in both modes.
-
-Current-page underlines and keyboard focus rings use Forest teal. The lighter teal is for dark surfaces. Navigation text stays neutral.
+The frontmatter describes the base document palette. Reading pages follow the system appearance. Home, Pro and Support use black in both appearances. Mint marks workout controls. Pro uses bronze. Themes changes the page, header and controls together without altering the original screenshots or storing a preference.
 
 ## Typography
 
-Body copy and headings use the system stack `-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif`. The homepage title and section headlines use the local italic serif stack for emphasis. The first line caps at 100px with -0.025em spacing. The italic word below it uses a larger size. The dial labels use the system monospace font. No downloaded fonts.
-
-Headings use tight tracking, balanced wrapping and a 1.08 line height. Desktop display size is `clamp(2.7rem, 5.6vw, 5.2rem)` at weight 600; section headings use `clamp(2rem, 4vw, 3.6rem)`. Body text is 17px with a 1.6 line height, falling to 16px on phones. Buttons use weight 650. Captions and small notes use the muted role.
+Display headings use Avenir Next Condensed with Arial Narrow, Impact and system fallbacks. Short labels use monospace. Body text stays in the system sans serif. No fonts are downloaded.
 
 ## Layout
 
-A centered container caps at 1160px with 24px side padding. The homepage pairs One more rep with an interactive weight plate. Plan, Lift and Rest switch between native screenshots. A strength chart follows, with the estimate and change above it. The full barbell demo stays on Pro. Pro uses the same detail system. Focused document pages use narrower reading widths.
-
-At 920px navigation moves into a menu. At 740px the hero, demo and theme picker stack. At 600px plan choices stack. The homepage uses 72px gaps between sections, reduced to 48px on phones. Homepage section headings use `clamp(1.75rem, 3.4vw, 3.05rem)`. Screenshots retain their original proportions at every width.
-
-## Elevation & Depth
-
-The homepage masthead extends to the viewport edges. Whitespace separates homepage sections. The homepage uses a black plate with a teal progress ring. The Pro page pairs a light barbell view with dark controls. Thin dividers separate individual questions.
-
-## Shapes
-
-Buttons and grouped surfaces share the standard radius. App screenshot corners use the phone radius, reduced to 28px on mobile. The touch icon keeps its established artwork. Screenshot details use CSS clipping and uniform scaling. Each opens the unchanged full image; source artwork is never reconstructed or recolored.
+The four main pages use a 1344px container with fluid gutters. Home pairs a full-width photograph with a working sample set. The tour pins its phone at widths of at least 801px and heights of at least 650px. Smaller screens use buttons to change the text and image together. Pro puts the bar calculator before feature details and plans. Support pairs search and contact information with grouped answers.
 
 ## Components
 
-- **Buttons:** primary links pair accent and on-accent colors with a hover color. Secondary links have a line border. Standard buttons have a 48px minimum height. The workout demo uses teal for logging a set.
-- **Focus:** keyboard focus has a 3px outline using the focus token, offset by 5px. The skip link appears on focus.
-- **Navigation:** compact text links use accent color and underlining on hover or the current page. The 52px sticky header stays black on every page in both appearances. It pairs the app’s original plate layers with Stack™ and keeps the download visible. Without scripts mobile links wrap below it. The small mark uses transparent plates.
-- **Theme preview:** 56px minimum-height buttons select unchanged Forest, Dracula or Barbie screenshots. Selection updates the image, alternate text, description and `aria-pressed`. The selected color also appears behind the phone and around the selected button.
-- **Plans and closing panels:** rounded surfaces use either a line border or the surface role, with token spacing.
-- **Questions:** native details and summary controls expand supporting answers. Thin dividers separate entries.
-- **Motion:** Sections rise 16px as they enter view in browsers with scroll animations. Reduced motion disables the rise and smooth scrolling.
+- The sticky header keeps the original plates, Stack™ and download badge. A pill identifies the current page. At 920px the links move into a menu. They wrap when scripts are off.
+- Themes fans three phones around the active screenshot. Buttons and swipes select the next preview.
+- Native disclosure controls keep answers accessible without search.
+- A thin line shows reading progress in browsers with scroll timelines. Reduced motion removes the animation.
+- The homepage sample resets on reload. Its short rest timer is for demonstration only.
 
 ## Do's and Don'ts
 

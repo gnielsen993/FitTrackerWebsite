@@ -132,3 +132,27 @@
     if (get('logger').hidden) reset();
   };
 })();
+
+// Keep the Lock Screen deep link usable from other pages and browser history.
+(() => {
+  const tools = document.querySelector('.toolbox');
+  const buttons = [...tools.querySelectorAll('[data-tool]')];
+  const panels = [...tools.querySelectorAll('.story')];
+  function choose(index) {
+    panels.forEach((panel, i) => {
+      panel.hidden = i !== index;
+      buttons[i].setAttribute('aria-pressed', String(i === index));
+    });
+  }
+  buttons.forEach((button, i) => button.addEventListener('click', () => choose(i)));
+  function sync() {
+    if (location.hash === '#keep-moving') {
+      choose(3);
+      tools.scrollIntoView();
+    }
+  }
+  tools.querySelector('.tool-switch').hidden = false;
+  choose(0);
+  sync();
+  window.addEventListener('hashchange', sync);
+})();

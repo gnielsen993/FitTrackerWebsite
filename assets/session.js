@@ -18,7 +18,8 @@
 
   function update(value, total) {
     display.value = value;
-    ring.setAttribute('stroke-dashoffset', 120 * (1 - value / total));
+    ring.max = total;
+    ring.value = value;
   }
 
   function ready() {
@@ -57,7 +58,7 @@
     sets++;
     status.textContent = 'Set ' + sets + ' logged · 135 lb × ' + reps;
     reset.hidden = false;
-    unit.textContent = 'Rest';
+    unit.textContent = 'Rest · sec';
     display.setAttribute('aria-live', 'off');
     display.setAttribute('aria-label', 'Rest seconds');
     for (const button of adjust) button.hidden = true;
@@ -79,22 +80,40 @@
   sample.hidden = false;
 })();
 
-// Keep every screen and caption readable without the selector.
+// Wide layouts pair the nearest paragraph with a pinned phone.
+// On compact screens the same buttons change both parts together.
 (() => {
   const tour = document.querySelector('.walkthrough');
-  const steps = tour.querySelectorAll('[data-step]');
-  const note = tour.querySelector('.step-note');
-  function show(step) {
-    for (const button of steps) button.setAttribute('aria-pressed', String(button === step));
-    for (const shot of tour.querySelectorAll('[data-shot]')) {
-      shot.hidden = shot.dataset.shot !== step.dataset.step;
-      const caption = shot.querySelector('figcaption');
-      caption.hidden = true;
-      if (!shot.hidden) note.textContent = caption.textContent;
-    }
+  const steps = [...tour.querySelectorAll('[data-step]')];
+  const phases = [...tour.querySelectorAll('[data-phase]')];
+  const screens = [...tour.querySelectorAll('[data-shot]')];
+  const wide = matchMedia('(min-width: 801px) and (min-height: 650px)');
+  let selected = -1;
+  function select(index) {
+    if (selected === index) return;
+    selected = index;
+    steps.forEach((step, i) => {
+      step.setAttribute('aria-pressed', String(i === index));
+      screens[i].hidden = i !== index;
+      phases[i].classList.toggle('current', i === index);
+    });
   }
-  for (const button of steps) button.addEventListener('click', () => show(button));
-  show(steps[0]);
-  note.hidden = false;
+  function follow() {
+    if (!wide.matches) return;
+    const distance = phases.map(phase => {
+      const box = phase.getBoundingClientRect();
+      return Math.abs(box.top + box.height / 2 - innerHeight / 2);
+    });
+    select(distance.indexOf(Math.min(...distance)));
+  }
+  steps.forEach((step, i) => step.addEventListener('click', () => {
+    select(i);
+    if (wide.matches) phases[i].scrollIntoView({ block: 'center' });
+  }));
+  tour.classList.add('interactive');
   tour.querySelector('.chapters').hidden = false;
+  select(0);
+  follow();
+  window.addEventListener('scroll', follow, { passive: true });
+  window.addEventListener('resize', follow);
 })();
