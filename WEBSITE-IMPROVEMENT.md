@@ -1,5 +1,7 @@
 # Website improvement brief
 
+**Start with the [Training Room report and reuse checklist](docs/training-room/README.md).** It covers the redesign merged at `12d66cf`. The earlier comparisons below show how it evolved.
+
 Help someone understand the product, try its most useful feature and take the next step with confidence. A visitor should recognize the product even if you cover the logo.
 
 ## Start with the visitor
@@ -33,7 +35,7 @@ Repeat the same steps with the same viewport, browser, color scheme and content.
 | Mobile and keyboard | | | |
 | Live deployment | | | |
 
-## Training room experiment
+## Training Room, merged 19 December 2026
 
 Compare the [plate concept at f6eeb3b](#one-more-rep-experiment) with the new [desktop opening](docs/training-room/home.png) and [phone opening](docs/training-room/phone.png). The first experiment put the demo on a plate. The second uses gym photography to set the scene and puts working controls beside the lift. The tradeoff is that visitors scroll to see the first real app screen. Test whether someone can identify the app and log a sample set before scrolling. No conversion data yet.
 
@@ -46,7 +48,7 @@ The references informed behavior. All implementation is local HTML, CSS and Java
 
 ## One more rep experiment
 
-Branch `design/one-more-rep` starts at c9f1dcd. The original report below covers main. This branch asks whether trying a set first gives a clearer sense of the product than seeing a phone first.
+Branch `design/one-more-rep` starts at c9f1dcd. The original report below covers the earlier main branch. This branch asks whether trying a set first gives a clearer sense of the product than seeing a phone first.
 
 | Main | Experiment |
 | --- | --- |
@@ -72,7 +74,7 @@ Baseline c7a07db at stack.lauterstar.com. Chrome measured an 85px headline with 
 4. Put theme choices beside the result. Make the selected theme clear on a phone.
 5. Compare the same screens and check navigation, downloads, screenshots and theme selection. Record production separately.
 
-## What the references changed
+## What the references changed in the first redesign
 
 This pass kept the two-column hero, system type, black background and real screenshots. The largest change was moving working features into the homepage. The separate Pro and Themes pages still work.
 
@@ -85,7 +87,7 @@ This pass kept the two-column hero, system type, black background and real scree
 
 The scroll effect uses local CSS. Supporting browsers move sections up 16px and fade them in from 75% opacity. Reduced motion skips both effects. No library supplied the animation. Transitions.dev, affectUI, Libraries.dev, Bencho, BoardUI, beUI, Arc UI and Kobra remain references for future exploration. The shared reference list and selection checklist live in `~/Developer/BestPractices/practices/websites.md`.
 
-## Stack results
+## Stack results from the first redesign
 
 Compare the live baseline with the updated homepage at c6b3ef6. The captures use Chrome at 844px high. The desktop uses dark mode and the phone uses light mode. The transition row compares the intermediate layout at a0c3dbf with the new layout at the same heading position. The Themes screenshots show the same selection without scrolling.
 
