@@ -21,6 +21,8 @@
 
 // Keep direct image links as a no-JavaScript fallback.
 (() => {
+  const demo = document.querySelector(".try-set");
+  if (demo) demo.hidden = false;
   const viewer = document.querySelector('.screen-viewer');
   if (!viewer || typeof viewer.showModal !== 'function') return;
   let trigger;

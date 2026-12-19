@@ -9,7 +9,9 @@
   --accent-hover: #545454;
   --on-accent: #ffffff;
   --line: #d5d4d0;
-  --panel: #000000;
+  --panel: #1c1b1a;
+  --glow: #14b8a62e;
+  --display-serif: ui-serif, Georgia, serif;
   --panel-text: #faf9f6;
   --panel-muted: #bcbab6;
   --stack-accent-light: #0f766e;
@@ -41,7 +43,7 @@
   --font: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #000000; --surface: #181818; --text: #faf9f6; --muted: #afaeaa; --accent: #f5f4f1; --accent-hover: #c8c7c4; --on-accent: #000000; --line: #363636; --focus: var(--stack-accent); }
+  :root { --bg: #151514; --surface: #181818; --text: #faf9f6; --muted: #afaeaa; --accent: #f5f4f1; --accent-hover: #c8c7c4; --on-accent: #000000; --line: #363636; --focus: var(--stack-accent); }
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--header-height) + var(--space-m)); }
@@ -254,7 +256,7 @@ body.viewer-open { overflow: hidden; }
   .progress-story .story-copy, .lock-story .story-copy { max-width: none; }
 }
 
-/* The black masthead extends to both edges of the viewport. */
+/* The charcoal masthead extends to both edges of the viewport. */
 .home .hero-focused {
   position: relative;
   isolation: isolate;
@@ -271,35 +273,31 @@ body.viewer-open { overflow: hidden; }
   clip-path: inset(0 -100vmax);
 }
 .home .site-header { border-bottom: 0; }
-.home .hero-focused { border-top: 1px solid var(--plate-ridge); }
 .home .site-header { --focus: var(--stack-accent); color: var(--panel-text); }
 .home .site-header a { color: var(--panel-text); }
-.home .hero-focused { padding-block: var(--space-xxl); grid-template-columns: 1.15fr 1fr; }
-.home .hero-copy h1 { font-size: clamp(3.8rem, 6.2vw, 5.4rem); line-height: .99; letter-spacing: -.055em; }
-.home .hero-copy h1 span { color: var(--panel-muted); }
-.home .hero-copy p { max-width: 27rem; color: var(--panel-muted); }
+.home .hero-focused { padding-block: var(--space-xl); grid-template-columns: 1.15fr 1fr; }
+.home .hero-copy h1 { font-size: clamp(3rem, 5.15vw, 4.5rem); line-height: 1.08; letter-spacing: -.025em; }
+.home .hero-copy h1 span { font: italic 1.06em/1.08 var(--display-serif); color: var(--panel-text); }
+.home .hero-copy p { max-width: 26rem; color: var(--panel-muted); }
 .home .hero-copy .app-store-link { width: 156px; }
+.try-set { color: var(--stack-accent); font-weight: 600; text-decoration: none; }
+.try-set:hover { color: var(--panel-text); text-decoration: underline; }
 .logger-stage {
   display: grid;
-  place-items: start center;
-  height: clamp(340px, 34vw, 470px);
-  overflow: hidden;
-  padding-top: var(--space-xl);
-  background: repeating-radial-gradient(ellipse at 50% 110%, var(--panel) 0 32px, var(--plate-ridge) 33px, var(--panel) 35px 46px);
-  border-bottom: 1px solid var(--plate-edge);
+  place-items: center;
+  background: radial-gradient(ellipse closest-side, var(--glow), transparent);
 }
-.logger-device { width: min(66%, 284px); padding: var(--space-xs); background: var(--panel); border: 1px solid var(--plate-edge); border-radius: var(--radius-phone); }
+.logger-device { width: min(85%, 268px); padding: var(--space-xs); background: var(--stack-bg); border: 1px solid var(--plate-edge); border-radius: var(--radius-phone); }
 .logger-device img { border-radius: calc(var(--radius-phone) - var(--space-xs)); }
-.home .hero-proof .detail-open { color: var(--panel-text); align-items: baseline; }
-.home .hero-proof .detail-open span, .home .hero-proof figcaption { color: var(--panel-muted); font-weight: 400; }
-.home .hero-proof a:hover .detail-open span { text-decoration: underline; }
+.home .hero-proof .detail-open { justify-content: center; color: var(--panel-text); font-weight: 500; }
+.home .hero-proof figcaption { text-align: center; color: var(--panel-muted); }
+.home .hero-proof a:hover .detail-open { text-decoration: underline; }
 .home .routine-story { gap: var(--space-xxl); padding-block: var(--space-section); }
 .home .pro-intro { border: 1px solid var(--line); }
 @media (max-width: 740px) {
   .home .hero-focused { grid-template-columns: 1fr; gap: var(--space-l); padding-block: var(--space-xl); }
-  .home .hero-copy h1 { font-size: clamp(2.6rem, 10vw, 4.5rem); }
-  .logger-stage { height: 280px; padding-top: var(--space-m); }
-  .logger-device { width: min(74%, 240px); }
+  .home .hero-copy h1 { font-size: clamp(2.25rem, 10.6vw, 3.5rem); }
+  .logger-device { width: min(90%, 268px); }
   .home .routine-story { gap: var(--space-l); }
 }
 
