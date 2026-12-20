@@ -1,3 +1,7 @@
+## Unreleased
+
+- Updated the version, homepage link and release notes for the Mac setup fix in Stack 2.2.2. See the app’s `Docs/releases/v2.2.2.md`.
+
 ## 2026-12-19
 
 - Replaced the Home and Pro stock photos with original barbell art. App Store links now use text. The release script checks each image against its recorded source and file hash.
