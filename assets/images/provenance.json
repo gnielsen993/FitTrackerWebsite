@@ -10,50 +10,48 @@
   },
   {
     "path": "assets/images/screenshots/logger.png",
-    "sha256": "41a7b043378d217ad67614a305978a02f560bcc3d93abbd6ef4b31050c12293b",
+    "sha256": "5442ec7cb376c7bde4cc12f4e2c8202956408a8195972a49a8a457e78c699bed",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/logger.png"
+    "origin": "FitnessTracker f2bd6b8:Marketing/AppStore-2.0/raw/iphone/logger.png"
   },
   {
     "path": "assets/images/screenshots/plan.png",
-    "sha256": "c30089465fc9ecb780b8cf351de13ea21ae3c542b112feada4d3e5bc0c3e129b",
+    "sha256": "9c8fbf889e0f360d131abf8b875e9c6afd73b81ac473fab1a19b1e3ca544074c",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/plan.png"
+    "origin": "FitnessTracker f2bd6b8:Marketing/AppStore-2.0/raw/iphone/plan.png"
   },
   {
     "path": "assets/images/screenshots/strength.png",
-    "sha256": "dde05046bec564e9fef891605fb1609bf4d7e088f44c2f09adc57d234d15a627",
+    "sha256": "e549395117a703f843e23b07d94add228de6ce9ee0e2e7e54b67bc7f787a9066",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/strength.png"
+    "origin": "FitnessTracker f2bd6b8:Marketing/AppStore-2.0/raw/iphone/lift.png"
   },
   {
     "path": "assets/images/screenshots/plates.png",
-    "sha256": "0cdd7a3acd1f528c6246e28e883f0873b19ee4a86dc267d75c3d543ea675045e",
+    "sha256": "e05875a84fdc2e1e4d02a22561170cf0a27386df9be12e5392161afb808cbe11",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/plates.png"
+    "origin": "FitnessTracker f2bd6b8:Marketing/AppStore-2.0/raw/iphone/plates.png"
   },
   {
     "path": "assets/images/screenshots/adjustment.png",
-    "sha256": "78e574f9870ff7dec12a1b1fb435472311e852947ec8e8668900ee49031b01d4",
+    "sha256": "c11e88b16e8a7bf147963507fcecf41b3558d1cad30dcb0e78283ab9ebaf7704",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/adjustment.png",
-    "capturedOn": "2026-09-06",
-    "captureRun": "/tmp/StackHybridFinal.xcresult"
+    "origin": "FitnessTracker f2bd6b8:Marketing/AppStore-2.0/raw/iphone/adjustment.png"
   },
   {
     "path": "assets/images/screenshots/lock-screen.png",
@@ -62,34 +60,34 @@
       1179,
       2556
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/lock-screen.png"
+    "origin": "FitnessTracker f2bd6b8:Marketing/AppStore-2.0/raw/iphone/lock-screen.png"
   },
   {
     "path": "assets/images/screenshots/home.png",
-    "sha256": "1ef708d38f4cd4aca45d3a9987e553b691f621e7b1755b60c93f69d70009e673",
+    "sha256": "7c8083a71aa57de7692be697492c65f0d96c55505b4f4bdbf0998f9b238a01cd",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/home.png"
+    "origin": "FitnessTracker 9b0ce7c:FitnessTracker/Resources/PaywallScenes/scene-coverage-dark.png"
   },
   {
     "path": "assets/images/screenshots/theme-dracula.png",
-    "sha256": "5861649f1a35606bbeecb1cb3ad1f6374d1cfcdf0d5a0b619da5d368f74a0897",
+    "sha256": "f1ecfc79ce06ab42db768fd4b33d1a34bc474005e6aaad45ed4a9578d6006e1e",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-dracula.png"
+    "origin": "FitnessTracker 9b0ce7c:FitnessTracker/Resources/PaywallScenes/scene-coverage-dracula.png"
   },
   {
     "path": "assets/images/screenshots/theme-barbie.png",
-    "sha256": "61477fff29a54f359ee8aa0e132e06ab6dff686ab4c19885be1ce9c3b7837559",
+    "sha256": "d50fe20b69617c0ce388051ae5369277a0ae0d96dcfdbb0b7e4645da1a5bcc36",
     "dimensions": [
       1206,
       2622
     ],
-    "origin": "FitnessTracker/Marketing/AppStore-2.0/raw/iphone/theme-barbie.png"
+    "origin": "FitnessTracker 9b0ce7c:FitnessTracker/Resources/PaywallScenes/scene-coverage-barbie.png"
   },
   {
     "path": "assets/images/plates.png",
@@ -119,21 +117,39 @@
     "origin": "Original procedural rendering of a 45 lb Stack plate, 2026-12-19"
   },
   {
-    "path": "assets/images/deadlift.jpg",
-    "sha256": "4f1544868d83d5f8b37249057363b9d955382a27ee8c22a66b1ed52b14e3da71",
+    "path": "assets/images/apple-touch-icon.png",
+    "origin": "Resized Stack icon master",
+    "sha256": "77d0096c0404e60e49ce4f8a95a229de240436fe2b9c53ffcdc9e259fa3a0aed",
+    "dimensions": [
+      180,
+      180
+    ]
+  },
+  {
+    "path": "favicon.ico",
+    "origin": "Stack plate layers at 7a73f63, multi-size browser icon",
+    "sha256": "a7ccbb411bd1fe2d5e02e94f22ef7f1365bf7398efb31c083ec2ea146fae87c4",
+    "dimensions": [
+      64,
+      64
+    ]
+  },
+  {
+    "path": "assets/images/loaded-bar.jpg",
+    "origin": "Original procedural barbell render for Stack Home",
+    "sha256": "0f33f534af027aaf6b53219175c28ae2e85527638ac5b4ecb0fc2a424b8243b1",
     "dimensions": [
       2160,
       1440
-    ],
-    "origin": "Victor Freitas via Unsplash https://unsplash.com/photos/person-lifting-barbell-in-gym-vqDAUejnwKw"
+    ]
   },
   {
-    "path": "assets/images/overhead.jpg",
-    "sha256": "d1dcba0b2981cb26860956ae83bb3dc1a1b2cd06a2376da2ad5dfebcd4bd1f42",
+    "path": "assets/images/plate-detail.jpg",
+    "origin": "Original procedural plate close-up for Stack Pro",
+    "sha256": "bd7d880b1d4f469ff4a36661a69933fde170f35b34422ee7e719758dcd04b139",
     "dimensions": [
       1280,
       1916
-    ],
-    "origin": "Redd Francisco via Unsplash https://unsplash.com/photos/a-man-lifting-a-barbell-in-a-dark-gym-t9DxAo7VOCg"
+    ]
   }
 ]

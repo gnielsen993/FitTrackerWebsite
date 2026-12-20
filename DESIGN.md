@@ -39,7 +39,7 @@ spacing:
 
 ## Overview
 
-The Training room branch pairs gym photography with the original plate mark and native app screenshots. See [the comparison](WEBSITE-IMPROVEMENT.md) for the earlier concepts.
+The Training room branch pairs original barbell art with the original plate mark and native app screenshots. See [the comparison](WEBSITE-IMPROVEMENT.md) for the earlier concepts.
 
 ## Colors
 
@@ -51,11 +51,11 @@ Display headings use Avenir Next Condensed with Arial Narrow, Impact and system 
 
 ## Layout
 
-The four main pages use a 1344px container with fluid gutters. Home pairs a full-width photograph with a working sample set. The tour pins its phone at widths of at least 801px and heights of at least 650px. Smaller screens use buttons to change the text and image together. Pro puts the bar calculator before feature details and plans. Support pairs search and contact information with grouped answers.
+The four main pages use a 1344px container with fluid gutters. Home pairs a full-width rendering with a working sample set. The tour pins its phone at widths of at least 801px and heights of at least 650px. Smaller screens use buttons to change the text and image together. Pro puts the bar calculator before feature details and plans. Support pairs search and contact information with grouped answers.
 
 ## Components
 
-- The sticky header keeps the original plates, Stack™ and download badge. A pill identifies the current page. At 920px the links move into a menu. They wrap when scripts are off.
+- The sticky header keeps the original plates, Stack™ and App Store link. A pill identifies the current page. At 920px the links move into a menu. They wrap when scripts are off.
 - Themes fans three phones around the active screenshot. Buttons and swipes select the next preview.
 - Native disclosure controls keep answers accessible without search.
 - A thin line shows reading progress in browsers with scroll timelines. Reduced motion removes the animation.
@@ -73,7 +73,7 @@ The four main pages use a 1344px container with fluid gutters. Home pairs a full
 
 ## App Store and company links
 
-All download actions use the existing official black App Store badge, with its original artwork and proportions. Standard buttons remain for internal page actions. Each footer links to More apps from Lauterstar.
+Download actions use text links to the App Store. Standard buttons remain for internal page actions. Each footer links to More apps from Lauterstar.
 
 ## Screenshot viewing
 

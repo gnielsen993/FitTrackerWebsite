@@ -1,18 +1,17 @@
-# Image provenance
+# Stack website images
 
-The Stack icon is copied from FitnessTracker/Assets.xcassets/AppIcon.appiconset/icon-1024.png at app commit 02366ed. It is the approved plate design reconstructed as vector layers and exported by the app's icon renderer.
+The release list is [provenance.json](provenance.json). Record the source, permissions, dimensions and SHA-256 of each new image before adding it. A hash identifies the reviewed bytes. It cannot prove permission.
 
-The new website screenshots are copied byte for byte from FitnessTracker/Marketing/AppStore-2.0/raw/iphone. They are native screenshots, not AI-generated interfaces. The capture README and manifest there record simulator devices, source commit f01434496c5a2c2fcecc4950ef2b67abd431a590 and result bundles. Lock Screen is the user-supplied native capture recorded in that manifest. Example data is used and Pro is enabled in demonstrations. Theme alternatives are actual presets. No screenshot is recolored or stretched.
+## Product artwork
 
-Other pre-existing screenshots and the App Store badge remain historical repository assets. New pages use only the files listed in the adjacent provenance manifest.
+The icon master matches FitnessTracker at 02366ed, FitnessTracker/Assets.xcassets/AppIcon.appiconset/icon-1024.png. The touch icon is a resized export. The browser and header marks use the three plate layers from FitnessTracker/AppIcon.icon/Assets at 7a73f63. The transparent export uses viewBox 96 112 832 832. The ICO contains 16, 32, 48 and 64 pixel sizes.
 
-The touch icon is a resized copy of the approved Stack icon. The transparent browser and header marks use the original bottom, middle and top SVG layers from FitnessTracker/AppIcon.icon/Assets at 7a73f63. The export uses viewBox 96 112 832 832 without the square background. The ICO contains 16, 32, 48 and 64 pixel versions.
+Each of the nine native captures matches the app commit and file in the release list byte for byte. The Home and theme previews come from the app's paywall scenes. The strength chart comes from lift.png. Lock Screen is the owner-supplied Live Activity capture. Use these only to show Stack. See [Apple marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/). App Store links use plain text.
 
-The One more rep concept uses an original 1440px rendering of a weight plate. A radial height profile, raised type, seeded surface grain and directional lighting were rendered locally to stack-disc.jpg. HTML buttons and an SVG progress ring sit above the image. This is a website demo. All app screens in the tour remain native captures.
+This review assumes the publisher controls the Stack artwork and the content embedded in its app. Check any new screen for personal information, third-party artwork and marks before publishing.
 
-## Training room photography
+## Original site artwork
 
-- deadlift.jpg by [Victor Freitas](https://unsplash.com/photos/person-lifting-barbell-in-gym-vqDAUejnwKw)
-- overhead.jpg by [Redd Francisco](https://unsplash.com/photos/a-man-lifting-a-barbell-in-a-dark-gym-t9DxAo7VOCg)
+On 2026-12-19 we rendered loaded-bar.jpg and plate-detail.jpg locally from cylinder geometry, simulated lighting and seeded grain. No source photographs, people, brand marks, external models or texture files were used. The earlier stack-disc.jpg uses a radial height profile, raised type, grain and directional lighting.
 
-Both photographs are served locally under the [Unsplash License](https://unsplash.com/license). CSS controls cropping and tone. Neither photograph depicts the app.
+These renders replace the former Unsplash photos by Victor Freitas and Redd Francisco. [Unsplash terms, section 5](https://unsplash.com/terms) exclude separate rights in identifiable people, brands and artwork. No separate releases were on file. When deploying, remove deadlift.jpg, overhead.jpg and app-store-badge.svg from the host and purge cached copies. Preparing a fresh directory does not delete old server files.

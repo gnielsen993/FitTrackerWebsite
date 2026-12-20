@@ -37,14 +37,14 @@ Repeat the same steps with the same viewport, browser, color scheme and content.
 
 ## Training Room, merged 19 December 2026
 
-Compare the [plate concept at f6eeb3b](#one-more-rep-experiment) with the new [desktop opening](docs/training-room/home.png) and [phone opening](docs/training-room/phone.png). The first experiment put the demo on a plate. The second uses gym photography to set the scene and puts working controls beside the lift. The tradeoff is that visitors scroll to see the first real app screen. Test whether someone can identify the app and log a sample set before scrolling. No conversion data yet.
+Compare the [plate concept at f6eeb3b](#one-more-rep-experiment) with the new [desktop opening](docs/training-room/home.png) and [phone opening](docs/training-room/phone.png). The first experiment put the demo on a plate. The second uses original barbell art to set the scene and puts working controls beside the lift. The tradeoff is that visitors scroll to see the first real app screen. Test whether someone can identify the app and log a sample set before scrolling. No conversion data yet.
 
 - [Workout tour](docs/training-room/tour.png). A pinned phone follows Plan, Lift and Rest. Compact screens use direct choices. The moving selection draws on [HorizonX sliding tabs](https://horizonx.so/explore/animated-sliding-tabs).
 - [Pro](docs/training-room/pro.png). A warm accent separates the paid tools. Try loading a bar before comparing plans. A selector replaces four consecutive feature sections.
 - [Themes](docs/training-room/themes.png). The [Kobra](https://kobra.systems/) carousel reference informed the neighboring previews. Tap either phone or use a labeled button to change the whole page. The [beUI](https://beui.dev/) motion reference informed the coordinated color and position changes.
 - [Support](docs/training-room/support.png). Search the answers as well as the questions. Keep contact information accessible when there are no matches.
 
-The references informed behavior. All implementation is local HTML, CSS and JavaScript. No component packages, web fonts or remote image requests. See [photo credits](assets/images/PROVENANCE.md).
+The references informed behavior. All implementation is local HTML, CSS and JavaScript. No component packages, web fonts or remote image requests. See [image sources](assets/images/PROVENANCE.md).
 
 ## One more rep experiment
 

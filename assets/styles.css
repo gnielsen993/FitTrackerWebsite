@@ -95,10 +95,25 @@ h3 { font-size: 1.45rem; letter-spacing: -.02em; }
 .button.primary { color: var(--on-accent); background: var(--accent); }
 .button.primary:hover { background: var(--accent-hover); }
 .button.secondary { border-color: var(--line); }
-/* Use Apple's supplied badge unchanged, including its own border and lettering. */
-.app-store-link { display: inline-block; flex-shrink: 0; width: 180px; line-height: 0; }
-.app-store-link img { width: 100%; height: auto; }
-.site-header > .app-store-link { width: 120px; }
+.app-store-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: var(--space-s) var(--space-m);
+  border-radius: var(--radius-phone);
+  background: var(--text);
+  color: var(--bg);
+  font-size: .875rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+.site-header > .app-store-link, .marketing .app-store-link {
+  background: var(--panel-text);
+  color: var(--panel);
+}
+.app-store-link:hover { text-decoration: underline; }
 .site-header :focus-visible { outline-offset: 1px; }
 .latest-release { padding-bottom: var(--space-l); margin-bottom: var(--space-xl); border-bottom: 1px solid var(--line); }
 .latest-release h2 { margin-top: var(--space-m); }
@@ -195,7 +210,6 @@ dd { margin: 0 0 var(--space-l); color: var(--muted); }
   .site-header nav a { min-height: 44px; }
   .site-header:has(.menu-toggle[aria-expanded="true"]) { max-height: 100dvh; overflow-y: auto; }
   .site-header:not(:has(.menu-toggle)) { position: relative; }
-  .site-header > .app-store-link { width: min(32vw, 120px); }
   .site-header nav { gap: var(--space-s); order: 3; width: 100%; justify-content: space-between; }
   .story { padding-left: 0; padding-right: 0; gap: var(--space-xl); }
 }
@@ -351,7 +365,6 @@ body.viewer-open { overflow: hidden; }
 .opening h1 span { color: var(--mint); }
 .pitch > p:not(.eyeline) { font-size: clamp(1.125rem, 1.6vw, 1.4rem); line-height: 1.4; max-width: 32ch; margin: 0; }
 .pitch .actions { margin-block: var(--space-l) 0; }
-.pitch .app-store-link { width: 144px; }
 .inside-link { font-size: .95rem; text-decoration: none; }
 .sample {
   width: min(100%, 22rem);
@@ -456,13 +469,12 @@ body.viewer-open { overflow: hidden; }
 }
 @media (max-width: 800px) {
   .opening { flex-direction: column; align-items: start; justify-content: end; gap: var(--space-xl); padding-block: var(--space-xl); min-height: max(690px, calc(100svh - var(--header-height))); }
-  .training-photo { object-position: 43% center; }
+  .training-photo { object-position: 65% center; }
   .opening::before { background: linear-gradient(0deg,var(--panel),var(--shade) 46%,transparent); }
   .opening h1 { font-size: clamp(4rem, 19vw, 6rem); }
   .pitch .eyeline { font-size: .65rem; margin-bottom: var(--space-m); }
   .pitch > p:not(.eyeline) { font-size: 1rem; }
   .pitch .actions { margin-block: var(--space-m) 0; gap: var(--space-m); }
-  .pitch .app-store-link { width: 126px; }
   .inside-link { font-size: .825rem; }
   .sample { width: min(100%, 24rem); }
   .dial { margin-block: var(--space-xs) var(--space-m); }
