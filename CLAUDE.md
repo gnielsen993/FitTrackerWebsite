@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository. Key conventions are mirrored in [`AGENTS.md`](AGENTS.md) for other AI tools.
+Rules for any coding agent working in this repository. `AGENTS.md` is a symlink to this file, so edit only this one.
 
 ## Project Overview
 
