@@ -1,5 +1,7 @@
 ## Unreleased
 
+- Updated the homepage link, version and workout notes for Stack 2.2.3. See the app’s `Docs/releases/v2.2.3.md`.
+
 - Updated the version, homepage link and release notes for the Mac setup fix in Stack 2.2.2. See the app’s `Docs/releases/v2.2.2.md`.
 
 ## 2026-12-19
